@@ -1,0 +1,509 @@
+id,name,variety,species,yield_tons_per_ha,water_requirement_mm,heat_tolerance_C,growing_days,soil_type,region,description,drought_tolerance_score,nutrient_use_efficiency
+CROP_0219,Yam,Yam_V10,Dioscorea rotundata,8.99,hello,43.4,206.0,alluvial,semi-arid,Tropical tuber crop with high starch content. Important in West Africa.,0.586,0.588
+CROP_0188,Onion,Onion_V09,Allium cepa,15.27,305,34.5,,sandy,semi-arid,Bulb vegetable with pungent flavor. Grown in a wide range of climates.,,0.25
+CROP_0147,Cotton,Cotton_V08,Gossypium hirsutum,2.3,659,38.7,148.0,silty,continental,Fiber crop grown in tropical and subtropical climates. Also yields cottonseed oil.,,0.925
+CROP_0115,Pea,Pea_V06,Pisum sativum,1.79,461,31.2,85.0,laterite,subtropical,Cool-season legume grown for both fresh and dried seeds.,0.497,
+CROP_0206,Cassava,Cassava_V07,Manihot esculenta,10.42,284,47.0,287.0,sandy,arid,Starchy root crop highly tolerant of drought. Staple in sub-Saharan Africa.,0.603,0.728
+CROP_0207,Cassava,Cassava_V08,Manihot esculenta,10.05,465,34.2,309.0,peaty,highland,Starchy root crop highly tolerant of drought. Staple in sub-Saharan Africa.,,0.558
+CROP_0342,Mustard,Mustard_V03,Brassica juncea,2.22,429,39.0,,laterite,subtropical,Mustard (Brassica juncea) grown in subtropical climates.,0.641,0.754
+CROP_0047,Barley,Barley_V08,Hordeum vulgare,3.71,310,38.4,126.0,laterite,semi-arid,Hardy cereal used in brewing and animal feed. Tolerates cold well.,,0.666
+CROP_0111,Pea,Pea_V02,Pisum sativum,2.49,178,34.0,99.0,sandy,arid,Cool-season legume grown for both fresh and dried seeds.,a,0.589
+CROP_0466,Fonio,Fonio_V07,Digitaria exilis,1.24,284,40.5,78.0,peaty,continental,Fonio (Digitaria exilis) grown in continental climates.,,0.335
+CROP_0439,Pigeon Pea,Pigeon Pea_V10,Cajanus cajan,1.5,515,38.7,185.0,clay,temperate,Pigeon Pea (Cajanus cajan) grown in temperate climates.,0.378,0.427
+CROP_0311,Flaxseed,Flaxseed_V02,Linum usitatissimum,1.06,ad,27.0,107.0,silty,continental,Flaxseed (Linum usitatissimum) grown in continental climates.,0.873,0.806
+CROP_0355,Sesame,Sesame_V06,Sesamum indicum,0.84,331,43.1,103.0,laterite,mediterranean,Sesame (Sesamum indicum) grown in mediterranean climates.,,0.297
+CROP_0081,Soybean,Soybean_V02,Glycine max,2.95,482,31.9,130.0,alluvial,continental,Nitrogen-fixing legume rich in protein and oil. Major global commodity.,,0.283
+CROP_0017,Rice,Rice_V08,Oryza sativa,5.64,850,,133.0,silty,mediterranean,Semi-aquatic cereal grown in flooded paddies. Primary food source in Asia.,0.649,
+CROP_0186,Onion,Onion_V07,Allium cepa,18.25,h,31.4,,chalky,temperate,Bulb vegetable with pungent flavor. Grown in a wide range of climates.,,
+CROP_0089,Soybean,Soybean_V10,Glycine max,3.09,631,35.1,,silty,temperate,Nitrogen-fixing legume rich in protein and oil. Major global commodity.,0.409,0.888
+CROP_0360,Safflower,Safflower_V01,Carthamus tinctorius,1.27,155,47.1,103.0,laterite,arid,Safflower (Carthamus tinctorius) grown in arid climates.,0.829,0.732
+CROP_0124,Groundnut,Groundnut_V05,Arachis hypogaea,2.12,508,39.2,110.0,alluvial,mediterranean,Tropical legume whose pods develop underground. Major oil and protein crop.,0.927,0.423
+CROP_0488,Velvet Bean,Velvet Bean_V09,Mucuna pruriens,3.53,778,39.4,132.0,sandy,mediterranean,Velvet Bean (Mucuna pruriens) grown in mediterranean climates.,0.143,0.91
+CROP_0406,Sweet Potato,Sweet Potato_V07,Ipomoea batatas,14.38,259,44.0,128.0,loamy,arid,Sweet Potato (Ipomoea batatas) grown in arid climates.,0.529,
+CROP_0182,Onion,Onion_V03,Allium cepa,18.66,527,31.5,95.0,clay,subtropical,Bulb vegetable with pungent flavor. Grown in a wide range of climates.,0.426,0.748
+CROP_0097,Chickpea,Chickpea_V08,Cicer arietinum,,463,41.4,106.0,chalky,tropical,Drought-tolerant legume widely grown in South Asia and the Mediterranean.,0.385,0.31
+CROP_0037,Sorghum,Sorghum_V08,Sorghum bicolor,3.48,347,40.5,107.0,sandy,temperate,Drought-tolerant cereal ideal for arid and semi-arid regions.,0.495,
+CROP_0415,Cowpea,Cowpea_V06,Vigna unguiculata,1.4,262,47.4,71.0,alluvial,semi-arid,Cowpea (Vigna unguiculata) grown in semi-arid climates.,,0.917
+CROP_0437,Pigeon Pea,Pigeon Pea_V08,Cajanus cajan,1.4,273,44.8,198.0,clay,arid,Pigeon Pea (Cajanus cajan) grown in arid climates.,0.444,0.375
+CROP_0473,Lupin,Lupin_V04,Lupinus angustifolius,1.82,390,26.3,158.0,peaty,temperate,Lupin (Lupinus angustifolius) grown in temperate climates.,0.424,
+CROP_0222,Banana,Banana_V03,Musa acuminata,30.94,1479,40.1,,clay,tropical,Tropical fruit crop grown year-round. High in potassium.,,
+CROP_0159,Sugarcane,Sugarcane_V10,Saccharum officinarum,58.35,700,43.2,357.0,clay,arid,Tall perennial grass grown in tropical climates for sugar and ethanol.,,
+CROP_0259,Tea,Tea_V10,Camellia sinensis,2.61,988,33.2,341.0,laterite,semi-arid,Evergreen shrub grown in highland tropics for its processed leaves.,0.665,
+CROP_0399,Tobacco,Tobacco_V10,Nicotiana tabacum,2.39,792,36.4,103.0,alluvial,mediterranean,Tobacco (Nicotiana tabacum) grown in mediterranean climates.,,
+CROP_0185,Onion,Onion_V06,Allium cepa,15.13,451,32.0,103.0,silty,mediterranean,Bulb vegetable with pungent flavor. Grown in a wide range of climates.,0.146,0.873
+CROP_0036,Sorghum,Sorghum_V07,Sorghum bicolor,3.5,306,41.1,96.0,laterite,mediterranean,Drought-tolerant cereal ideal for arid and semi-arid regions.,0.95,
+CROP_0320,Hemp,Hemp_V01,Cannabis sativa,2.03,246,39.3,91.0,clay,arid,Hemp (Cannabis sativa) grown in arid climates.,0.486,0.782
+CROP_0451,Chia,Chia_V02,Salvia hispanica,0.65,186,,94.0,peaty,arid,Chia (Salvia hispanica) grown in arid climates.,,0.839
+CROP_0339,Canola,Canola_V10,Brassica napus,2.97,559,29.3,98.0,peaty,temperate,Canola (Brassica napus) grown in temperate climates.,0.572,0.41
+CROP_0253,Tea,Tea_V04,Camellia sinensis,3.65,881,31.8,395.0,clay,semi-arid,Evergreen shrub grown in highland tropics for its processed leaves.,0.709,0.281
+CROP_0120,Groundnut,Groundnut_V01,Arachis hypogaea,2.37,683,42.4,,sandy,subtropical,Tropical legume whose pods develop underground. Major oil and protein crop.,0.531,
+CROP_0138,Sunflower,Sunflower_V09,Helianthus annuus,2.33,323,43.9,108.0,silty,arid,Tall annual grown for edible oil and seeds. Tolerates dry conditions.,,0.518
+CROP_0041,Barley,Barley_V02,Hordeum vulgare,4.28,413,29.7,104.0,silty,highland,Hardy cereal used in brewing and animal feed. Tolerates cold well.,0.52,0.444
+CROP_0052,Millet,Millet_V03,Pennisetum glaucum,2.95,342,47.8,74.0,clay,subtropical,Highly drought-resistant small-grain cereal grown in Africa and Asia.,0.903,0.81
+CROP_0348,Mustard,Mustard_V09,Brassica juncea,1.72,187,39.7,92.0,laterite,arid,Mustard (Brassica juncea) grown in arid climates.,0.706,0.351
+CROP_0242,Coffee,Coffee_V03,Coffea arabica,2.19,805,24.9,311.0,silty,highland,Tropical shrub whose seeds are roasted to produce coffee beverage.,,0.283
+CROP_0288,Amaranth,Amaranth_V09,Amaranthus hypochondriacus,2.34,320,35.0,75.0,sandy,highland,Ancient grain crop with high protein content. Grows in warm climates.,0.393,0.729
+CROP_0379,Jute,Jute_V10,Corchorus olitorius,2.4,1229,33.2,,chalky,highland,Jute (Corchorus olitorius) grown in highland climates.,0.13,
+CROP_0414,Cowpea,Cowpea_V05,Vigna unguiculata,1.56,502,46.1,79.0,laterite,subtropical,Cowpea (Vigna unguiculata) grown in subtropical climates.,0.666,0.598
+CROP_0318,Flaxseed,Flaxseed_V09,Linum usitatissimum,1.32,522,31.5,91.0,sandy,subtropical,Flaxseed (Linum usitatissimum) grown in subtropical climates.,0.934,0.791
+CROP_0396,Tobacco,Tobacco_V07,Nicotiana tabacum,2.02,1008,40.5,104.0,clay,tropical,Tobacco (Nicotiana tabacum) grown in tropical climates.,0.272,0.453
+CROP_0363,Safflower,Safflower_V04,Carthamus tinctorius,1.48,423,45.1,115.0,chalky,tropical,Safflower (Carthamus tinctorius) grown in tropical climates.,,0.633
+CROP_0269,Cocoa,Cocoa_V10,Theobroma cacao,0.57,2061,36.6,382.0,peaty,tropical,Tropical tree whose seeds are used to produce chocolate.,0.503,
+CROP_0151,Sugarcane,Sugarcane_V02,Saccharum officinarum,86.08,2074,42.0,,chalky,tropical,Tall perennial grass grown in tropical climates for sugar and ethanol.,0.355,0.821
+CROP_0106,Lentil,Lentil_V07,Lens culinaris,1.22,315,31.6,86.0,loamy,highland,Cool-season legume rich in protein. Important in South Asian and Middle Eastern diets.,,
+CROP_0187,Onion,Onion_V08,Allium cepa,18.37,436,29.1,117.0,loamy,temperate,Bulb vegetable with pungent flavor. Grown in a wide range of climates.,,
+CROP_0018,Rice,Rice_V09,Oryza sativa,4.24,601,36.3,138.0,peaty,semi-arid,Semi-aquatic cereal grown in flooded paddies. Primary food source in Asia.,0.342,0.529
+CROP_0065,Oat,Oat_V06,Avena sativa,2.89,660,35.3,123.0,loamy,tropical,Cool-season cereal valued for human nutrition and livestock feed.,b,0.421
+CROP_0274,Quinoa,Quinoa_V05,Chenopodium quinoa,1.95,292,25.9,79.0,alluvial,highland,Andean pseudo-cereal rich in complete protein. Tolerates cold and salinity.,0.649,0.261
+CROP_0095,Chickpea,Chickpea_V06,Cicer arietinum,2.22,345,37.2,89.0,laterite,continental,Drought-tolerant legume widely grown in South Asia and the Mediterranean.,0.313,
+CROP_0297,Buckwheat,Buckwheat_V08,Fagopyrum esculentum,2.05,404,29.3,90.0,sandy,subtropical,Fast-growing pseudo-cereal tolerant of poor soils.,0.519,0.205
+CROP_0416,Cowpea,Cowpea_V07,Vigna unguiculata,1.3,,47.3,71.0,sandy,arid,Cowpea (Vigna unguiculata) grown in arid climates.,0.321,0.338
+CROP_0127,Groundnut,Groundnut_V08,Arachis hypogaea,2.29,764,43.7,106.0,laterite,tropical,Tropical legume whose pods develop underground. Major oil and protein crop.,0.92,0.933
+CROP_0496,Winged Bean,Winged Bean_V07,Psophocarpus tetragonolobus,2.34,1169,,106.0,loamy,tropical,Winged Bean (Psophocarpus tetragonolobus) grown in tropical climates.,,0.906
+CROP_0069,Oat,Oat_V10,Avena sativa,2.99,490,28.8,116.0,alluvial,continental,Cool-season cereal valued for human nutrition and livestock feed.,0.599,
+CROP_0114,Pea,Pea_V05,Pisum sativum,1.92,437,28.6,88.0,alluvial,mediterranean,Cool-season legume grown for both fresh and dried seeds.,0.685,0.319
+CROP_0038,Sorghum,Sorghum_V09,Sorghum bicolor,4.16,395,43.3,106.0,clay,mediterranean,Drought-tolerant cereal ideal for arid and semi-arid regions.,0.419,0.906
+CROP_0083,Soybean,Soybean_V04,Glycine max,2.66,708,37.7,128.0,clay,subtropical,Nitrogen-fixing legume rich in protein and oil. Major global commodity.,0.166,0.435
+CROP_0358,Sesame,Sesame_V09,Sesamum indicum,0.97,457,45.6,89.0,alluvial,subtropical,Sesame (Sesamum indicum) grown in subtropical climates.,0.633,0.869
+CROP_0312,Flaxseed,Flaxseed_V03,Linum usitatissimum,,,36.5,93.0,sandy,arid,Flaxseed (Linum usitatissimum) grown in arid climates.,,
+CROP_0176,Tomato,Tomato_V07,Solanum lycopersicum,49.26,912,36.7,103.0,sandy,tropical,Warm-season fruit grown globally. Rich in lycopene and vitamin C.,0.837,0.295
+CROP_0102,Lentil,Lentil_V03,Lens culinaris,1.15,484,41.2,,alluvial,tropical,Cool-season legume rich in protein. Important in South Asian and Middle Eastern diets.,0.368,
+CROP_0335,Canola,Canola_V06,Brassica napus,2.3,546,28.2,114.0,loamy,mediterranean,Canola (Brassica napus) grown in mediterranean climates.,0.382,0.755
+CROP_0048,Barley,Barley_V09,Hordeum vulgare,3.18,196,37.0,108.0,silty,arid,Hardy cereal used in brewing and animal feed. Tolerates cold well.,0.605,0.418
+CROP_0480,Velvet Bean,Velvet Bean_V01,Mucuna pruriens,3.18,720,,157.0,peaty,highland,Velvet Bean (Mucuna pruriens) grown in highland climates.,,0.496
+CROP_0220,Banana,Banana_V01,Musa acuminata,34.63,533,41.7,418.0,silty,arid,Tropical fruit crop grown year-round. High in potassium.,0.47,
+CROP_0134,Sunflower,Sunflower_V05,Helianthus annuus,2.03,424,39.4,123.0,clay,semi-arid,Tall annual grown for edible oil and seeds. Tolerates dry conditions.,0.195,0.822
+CROP_0015,Rice,Rice_V06,Oryza sativa,,761,33.9,153.0,alluvial,continental,Semi-aquatic cereal grown in flooded paddies. Primary food source in Asia.,,0.761
+CROP_0074,Rye,Rye_V05,Secale cereale,3.22,361,31.0,138.0,alluvial,mediterranean,Hardy cereal that grows in poor soils and cold climates.,,
+CROP_0123,Groundnut,Groundnut_V04,Arachis hypogaea,2.52,560,40.0,119.0,sandy,temperate,Tropical legume whose pods develop underground. Major oil and protein crop.,0.42,0.918
+CROP_0374,Jute,Jute_V05,Corchorus olitorius,2.38,1412,37.8,108.0,laterite,subtropical,Jute (Corchorus olitorius) grown in subtropical climates.,0.218,
+CROP_0184,Onion,Onion_V05,Allium cepa,15.67,217,37.9,103.0,clay,arid,Bulb vegetable with pungent flavor. Grown in a wide range of climates.,0.219,0.408
+CROP_0079,Rye,Rye_V10,Secale cereale,2.29,391,,140.0,peaty,temperate,Hardy cereal that grows in poor soils and cold climates.,0.398,
+CROP_0447,Black-eyed Pea,Black-eyed Pea_V08,Vigna unguiculata subsp.,1.15,571,45.1,73.0,chalky,tropical,Black-eyed Pea (Vigna unguiculata subsp.) grown in tropical climates.,0.395,0.257
+CROP_0279,Quinoa,Quinoa_V10,Chenopodium quinoa,1.87,282,29.3,90.0,laterite,continental,Andean pseudo-cereal rich in complete protein. Tolerates cold and salinity.,0.42,0.88
+CROP_0087,Soybean,Soybean_V08,Glycine max,2.93,526,34.3,128.0,peaty,mediterranean,Nitrogen-fixing legume rich in protein and oil. Major global commodity.,0.132,0.477
+CROP_0210,Yam,Yam_V01,Dioscorea rotundata,11.17,676,34.7,204.0,peaty,continental,Tropical tuber crop with high starch content. Important in West Africa.,0.697,0.63
+CROP_0369,Safflower,Safflower_V10,Carthamus tinctorius,1.52,475,44.7,113.0,peaty,tropical,Safflower (Carthamus tinctorius) grown in tropical climates.,0.566,0.93
+CROP_0006,Wheat,Wheat_V07,Triticum aestivum,,216,39.4,124.0,alluvial,arid,High-yield cereal crop widely grown in temperate climates. Staple food for billions.,0.773,0.517
+CROP_0470,Lupin,Lupin_V01,Lupinus angustifolius,2.37,570,31.7,140.0,silty,tropical,Lupin (Lupinus angustifolius) grown in tropical climates.,0.332,0.868
+CROP_0285,Amaranth,Amaranth_V06,Amaranthus hypochondriacus,2.34,272,38.1,73.0,laterite,continental,Ancient grain crop with high protein content. Grows in warm climates.,0.782,
+CROP_0016,Rice,Rice_V07,Oryza sativa,4.08,,40.4,145.0,sandy,tropical,Semi-aquatic cereal grown in flooded paddies. Primary food source in Asia.,0.9,0.627
+CROP_0392,Tobacco,Tobacco_V03,Nicotiana tabacum,2.93,906,37.2,109.0,clay,subtropical,Tobacco (Nicotiana tabacum) grown in subtropical climates.,0.571,0.926
+CROP_0255,Tea,Tea_V06,Camellia sinensis,2.88,1611,31.8,337.0,laterite,subtropical,Evergreen shrub grown in highland tropics for its processed leaves.,0.438,0.457
+CROP_0161,Potato,Potato_V02,Solanum tuberosum,24.69,234,31.8,89.0,laterite,arid,Cool-season tuber crop. Fourth largest food crop in the world.,0.589,0.382
+CROP_0266,Cocoa,Cocoa_V07,Theobroma cacao,0.43,1558,30.9,385.0,clay,temperate,Tropical tree whose seeds are used to produce chocolate.,0.81,
+CROP_0234,Mango,Mango_V05,Mangifera indica,11.95,1260,46.5,173.0,alluvial,tropical,"Tropical fruit tree valued for its sweet, juicy fruit.",0.354,0.241
+CROP_0075,Rye,Rye_V06,Secale cereale,3.74,509,30.8,128.0,laterite,subtropical,Hardy cereal that grows in poor soils and cold climates.,,0.726
+CROP_0410,Cowpea,Cowpea_V01,Vigna unguiculata,1.23,532,47.2,83.0,silty,tropical,Cowpea (Vigna unguiculata) grown in tropical climates.,0.727,0.764
+CROP_0055,Millet,Millet_V06,Pennisetum glaucum,3.1,249,42.2,77.0,alluvial,continental,Highly drought-resistant small-grain cereal grown in Africa and Asia.,0.884,0.581
+CROP_0338,Canola,Canola_V09,Brassica napus,1.92,507,23.2,114.0,loamy,highland,Canola (Brassica napus) grown in highland climates.,0.733,
+CROP_0346,Mustard,Mustard_V07,Brassica juncea,1.76,417,33.2,103.0,clay,temperate,Mustard (Brassica juncea) grown in temperate climates.,,
+CROP_0167,Potato,Potato_V08,Solanum tuberosum,23.49,731,30.7,80.0,loamy,tropical,Cool-season tuber crop. Fourth largest food crop in the world.,,0.383
+CROP_0217,Yam,Yam_V08,Dioscorea rotundata,10.71,773,38.5,231.0,clay,mediterranean,Tropical tuber crop with high starch content. Important in West Africa.,,0.233
+CROP_0080,Soybean,Soybean_V01,Glycine max,2.69,,38.5,138.0,laterite,semi-arid,Nitrogen-fixing legume rich in protein and oil. Major global commodity.,0.76,
+CROP_0008,Wheat,Wheat_V09,Triticum aestivum,5.27,702,38.8,115.0,peaty,tropical,High-yield cereal crop widely grown in temperate climates. Staple food for billions.,,0.915
+CROP_0039,Sorghum,Sorghum_V10,Sorghum bicolor,3.69,479,46.5,95.0,loamy,tropical,Drought-tolerant cereal ideal for arid and semi-arid regions.,0.39,0.837
+CROP_0474,Lupin,Lupin_V05,Lupinus angustifolius,2.15,460,24.6,131.0,peaty,continental,Lupin (Lupinus angustifolius) grown in continental climates.,,0.752
+CROP_0404,Sweet Potato,Sweet Potato_V05,Ipomoea batatas,13.77,516,37.3,112.0,silty,mediterranean,Sweet Potato (Ipomoea batatas) grown in mediterranean climates.,,0.549
+CROP_0025,Maize,Maize_V06,Zea mays,4.66,490,39.9,94.0,loamy,mediterranean,"Versatile crop used for food, feed, and biofuel. Thrives in warm climates.",,0.584
+CROP_0135,Sunflower,Sunflower_V06,Helianthus annuus,,421,41.2,108.0,alluvial,semi-arid,Tall annual grown for edible oil and seeds. Tolerates dry conditions.,0.536,0.543
+CROP_0477,Lupin,Lupin_V08,Lupinus angustifolius,2.07,411,27.7,140.0,peaty,continental,Lupin (Lupinus angustifolius) grown in continental climates.,0.534,0.51
+CROP_0054,Millet,Millet_V05,Pennisetum glaucum,2.26,179,47.6,73.0,sandy,semi-arid,Highly drought-resistant small-grain cereal grown in Africa and Asia.,,0.285
+CROP_0088,Soybean,Soybean_V09,Glycine max,3.37,562,33.8,134.0,alluvial,temperate,Nitrogen-fixing legume rich in protein and oil. Major global commodity.,,0.918
+CROP_0170,Tomato,Tomato_V01,Solanum lycopersicum,48.37,308,36.7,84.0,peaty,arid,Warm-season fruit grown globally. Rich in lycopene and vitamin C.,0.303,0.288
+CROP_0430,Pigeon Pea,Pigeon Pea_V01,Cajanus cajan,1.22,889,45.8,,silty,tropical,Pigeon Pea (Cajanus cajan) grown in tropical climates.,0.278,0.936
+CROP_0003,Wheat,Wheat_V04,Triticum aestivum,5.59,387,40.5,115.0,peaty,semi-arid,High-yield cereal crop widely grown in temperate climates. Staple food for billions.,0.485,
+CROP_0336,Canola,Canola_V07,Brassica napus,2.6,,26.2,,laterite,temperate,Canola (Brassica napus) grown in temperate climates.,0.341,
+CROP_0418,Cowpea,Cowpea_V09,Vigna unguiculata,,427,44.7,,sandy,mediterranean,Cowpea (Vigna unguiculata) grown in mediterranean climates.,0.195,
+CROP_0112,Pea,Pea_V03,Pisum sativum,1.93,416,29.2,79.0,clay,mediterranean,Cool-season legume grown for both fresh and dried seeds.,0.357,0.6
+CROP_0010,Rice,Rice_V01,Oryza sativa,6.32,872,32.8,159.0,silty,continental,Semi-aquatic cereal grown in flooded paddies. Primary food source in Asia.,,
+CROP_0303,Teff,Teff_V04,Eragrostis tef,1.14,310,38.5,102.0,chalky,mediterranean,Teff (Eragrostis tef) grown in mediterranean climates.,0.269,0.632
+CROP_0490,Winged Bean,Winged Bean_V01,Psophocarpus tetragonolobus,2.35,442,41.7,129.0,clay,arid,Winged Bean (Psophocarpus tetragonolobus) grown in arid climates.,0.309,0.807
+CROP_0434,Pigeon Pea,Pigeon Pea_V05,Cajanus cajan,1.75,961,44.7,180.0,sandy,tropical,Pigeon Pea (Cajanus cajan) grown in tropical climates.,0.446,
+CROP_0452,Chia,Chia_V03,Salvia hispanica,0.96,589,38.5,87.0,laterite,tropical,Chia (Salvia hispanica) grown in tropical climates.,0.814,0.832
+CROP_0040,Barley,Barley_V01,Hordeum vulgare,4.24,462,30.1,120.0,sandy,continental,Hardy cereal used in brewing and animal feed. Tolerates cold well.,0.557,
+CROP_0129,Groundnut,Groundnut_V10,Arachis hypogaea,2.86,498,39.0,133.0,laterite,temperate,Tropical legume whose pods develop underground. Major oil and protein crop.,0.346,0.228
+CROP_0068,Oat,Oat_V09,Avena sativa,,,32.9,121.0,silty,subtropical,Cool-season cereal valued for human nutrition and livestock feed.,,0.288
+CROP_0262,Cocoa,Cocoa_V03,Theobroma cacao,0.41,710,36.2,412.0,loamy,arid,Tropical tree whose seeds are used to produce chocolate.,0.623,
+CROP_0254,Tea,Tea_V05,Camellia sinensis,2.26,696,34.2,357.0,alluvial,arid,Evergreen shrub grown in highland tropics for its processed leaves.,0.597,
+CROP_0169,Potato,Potato_V10,Solanum tuberosum,18.66,636,28.5,94.0,sandy,tropical,Cool-season tuber crop. Fourth largest food crop in the world.,0.516,0.924
+CROP_0373,Jute,Jute_V04,Corchorus olitorius,2.94,938,35.6,,sandy,continental,Jute (Corchorus olitorius) grown in continental climates.,0.101,0.62
+CROP_0057,Millet,Millet_V08,Pennisetum glaucum,2.59,193,49.1,69.0,silty,semi-arid,Highly drought-resistant small-grain cereal grown in Africa and Asia.,0.733,0.729
+CROP_0481,Velvet Bean,Velvet Bean_V02,Mucuna pruriens,2.97,625,37.0,165.0,silty,temperate,Velvet Bean (Mucuna pruriens) grown in temperate climates.,,0.604
+CROP_0232,Mango,Mango_V03,Mangifera indica,12.03,662,44.0,198.0,alluvial,semi-arid,"Tropical fruit tree valued for its sweet, juicy fruit.",0.815,0.857
+CROP_0429,Mung Bean,Mung Bean_V10,Vigna radiata,0.97,360,32.1,62.0,clay,highland,Mung Bean (Vigna radiata) grown in highland climates.,,0.304
+CROP_0442,Black-eyed Pea,Black-eyed Pea_V03,Vigna unguiculata subsp.,1.34,323,34.2,,alluvial,highland,Black-eyed Pea (Vigna unguiculata subsp.) grown in highland climates.,0.602,
+CROP_0440,Black-eyed Pea,Black-eyed Pea_V01,Vigna unguiculata subsp.,,371,40.4,83.0,alluvial,mediterranean,Black-eyed Pea (Vigna unguiculata subsp.) grown in mediterranean climates.,0.565,0.914
+CROP_0203,Cassava,Cassava_V04,Manihot esculenta,9.53,521,,312.0,loamy,highland,Starchy root crop highly tolerant of drought. Staple in sub-Saharan Africa.,0.778,0.387
+CROP_0149,Cotton,Cotton_V10,Gossypium hirsutum,1.98,,44.2,166.0,loamy,arid,Fiber crop grown in tropical and subtropical climates. Also yields cottonseed oil.,,0.885
+CROP_0381,Sisal,Sisal_V02,Agave sisalana,1.62,,46.7,395.0,sandy,arid,Sisal (Agave sisalana) grown in arid climates.,0.301,0.336
+CROP_0484,Velvet Bean,Velvet Bean_V05,Mucuna pruriens,2.43,653,36.6,147.0,alluvial,continental,Velvet Bean (Mucuna pruriens) grown in continental climates.,0.471,0.321
+CROP_0420,Mung Bean,Mung Bean_V01,Vigna radiata,1.19,418,36.0,,silty,continental,Mung Bean (Vigna radiata) grown in continental climates.,0.667,0.498
+CROP_0349,Mustard,Mustard_V10,Brassica juncea,1.45,524,39.5,90.0,clay,tropical,Mustard (Brassica juncea) grown in tropical climates.,0.426,0.793
+CROP_0109,Lentil,Lentil_V10,Lens culinaris,1.66,429,36.6,,sandy,mediterranean,Cool-season legume rich in protein. Important in South Asian and Middle Eastern diets.,0.532,0.291
+CROP_0244,Coffee,Coffee_V05,Coffea arabica,2.35,944,28.7,349.0,loamy,temperate,Tropical shrub whose seeds are roasted to produce coffee beverage.,0.472,0.666
+CROP_0116,Pea,Pea_V07,Pisum sativum,2.68,213,32.8,80.0,chalky,arid,Cool-season legume grown for both fresh and dried seeds.,0.947,
+CROP_0403,Sweet Potato,Sweet Potato_V04,Ipomoea batatas,14.07,495,33.9,119.0,silty,continental,Sweet Potato (Ipomoea batatas) grown in continental climates.,0.857,0.309
+CROP_0308,Teff,Teff_V09,Eragrostis tef,1.48,467,40.7,91.0,alluvial,subtropical,Teff (Eragrostis tef) grown in subtropical climates.,0.215,0.911
+CROP_0136,Sunflower,Sunflower_V07,Helianthus annuus,1.55,,38.3,126.0,clay,semi-arid,Tall annual grown for edible oil and seeds. Tolerates dry conditions.,0.894,0.252
+CROP_0240,Coffee,Coffee_V01,Coffea arabica,,1118,34.0,387.0,laterite,tropical,Tropical shrub whose seeds are roasted to produce coffee beverage.,0.275,0.714
+CROP_0491,Winged Bean,Winged Bean_V02,Psophocarpus tetragonolobus,2.25,636,41.1,106.0,sandy,semi-arid,Winged Bean (Psophocarpus tetragonolobus) grown in semi-arid climates.,0.464,0.889
+CROP_0486,Velvet Bean,Velvet Bean_V07,Mucuna pruriens,2.44,892,,,alluvial,tropical,Velvet Bean (Mucuna pruriens) grown in tropical climates.,0.454,0.945
+CROP_0278,Quinoa,Quinoa_V09,Chenopodium quinoa,1.89,236,35.5,77.0,chalky,semi-arid,Andean pseudo-cereal rich in complete protein. Tolerates cold and salinity.,0.651,0.277
+CROP_0327,Hemp,Hemp_V08,Cannabis sativa,1.95,581,35.9,103.0,alluvial,subtropical,Hemp (Cannabis sativa) grown in subtropical climates.,0.606,
+CROP_0168,Potato,Potato_V09,Solanum tuberosum,21.4,245,29.1,93.0,sandy,arid,Cool-season tuber crop. Fourth largest food crop in the world.,0.268,
+CROP_0066,Oat,Oat_V07,Avena sativa,2.81,527,30.9,125.0,sandy,mediterranean,Cool-season cereal valued for human nutrition and livestock feed.,0.735,0.454
+CROP_0487,Velvet Bean,Velvet Bean_V08,Mucuna pruriens,3.49,9999,42.1,130.0,sandy,arid,Velvet Bean (Mucuna pruriens) grown in arid climates.,0.466,
+CROP_0417,Cowpea,Cowpea_V08,Vigna unguiculata,1.22,171,49.7,86.0,peaty,arid,Cowpea (Vigna unguiculata) grown in arid climates.,0.906,
+CROP_0032,Sorghum,Sorghum_V03,Sorghum bicolor,4.25,326,41.3,88.0,alluvial,mediterranean,Drought-tolerant cereal ideal for arid and semi-arid regions.,0.331,
+CROP_0499,Winged Bean,Winged Bean_V10,Psophocarpus tetragonolobus,2.5,856,33.8,128.0,laterite,highland,Winged Bean (Psophocarpus tetragonolobus) grown in highland climates.,0.454,0.322
+CROP_0016,Rice,Rice_V07,Oryza sativa,4.08,,40.4,145.0,sandy,tropical,Semi-aquatic cereal grown in flooded paddies. Primary food source in Asia.,0.9,0.627
+CROP_0468,Fonio,Fonio_V09,Digitaria exilis,1.2,340,,75.0,laterite,subtropical,Fonio (Digitaria exilis) grown in subtropical climates.,,
+CROP_0263,Cocoa,Cocoa_V04,Theobroma cacao,0.57,673,38.2,354.0,clay,arid,Tropical tree whose seeds are used to produce chocolate.,0.397,0.863
+CROP_0154,Sugarcane,Sugarcane_V05,Saccharum officinarum,62.97,1376,36.3,364.0,clay,continental,Tall perennial grass grown in tropical climates for sugar and ethanol.,,0.605
+CROP_0365,Safflower,Safflower_V06,Carthamus tinctorius,,196,46.2,95.0,clay,arid,Safflower (Carthamus tinctorius) grown in arid climates.,0.125,0.877
+CROP_0189,Onion,Onion_V10,Allium cepa,13.57,9999,27.0,97.0,loamy,highland,Bulb vegetable with pungent flavor. Grown in a wide range of climates.,0.702,
+CROP_0141,Cotton,Cotton_V02,Gossypium hirsutum,2.86,704,40.7,149.0,sandy,mediterranean,Fiber crop grown in tropical and subtropical climates. Also yields cottonseed oil.,,0.644
+CROP_0386,Sisal,Sisal_V07,Agave sisalana,1.15,621,41.2,375.0,silty,mediterranean,Sisal (Agave sisalana) grown in mediterranean climates.,0.86,0.363
+CROP_0498,Winged Bean,Winged Bean_V09,Psophocarpus tetragonolobus,2.33,394,40.2,133.0,laterite,arid,Winged Bean (Psophocarpus tetragonolobus) grown in arid climates.,0.505,
+CROP_0282,Amaranth,Amaranth_V03,Amaranthus hypochondriacus,2.62,178,44.1,85.0,laterite,arid,Ancient grain crop with high protein content. Grows in warm climates.,,0.413
+CROP_0485,Velvet Bean,Velvet Bean_V06,Mucuna pruriens,3.57,672,33.6,146.0,sandy,highland,Velvet Bean (Mucuna pruriens) grown in highland climates.,,0.689
+CROP_0382,Sisal,Sisal_V03,Agave sisalana,1.7,498,37.8,380.0,laterite,highland,Sisal (Agave sisalana) grown in highland climates.,,0.751
+CROP_0028,Maize,Maize_V09,Zea mays,6.31,452,35.2,113.0,alluvial,highland,"Versatile crop used for food, feed, and biofuel. Thrives in warm climates.",0.726,
+CROP_0101,Lentil,Lentil_V02,Lens culinaris,1.7,285,38.3,77.0,clay,semi-arid,Cool-season legume rich in protein. Important in South Asian and Middle Eastern diets.,0.564,0.81
+CROP_0344,Mustard,Mustard_V05,Brassica juncea,1.72,303,40.7,102.0,loamy,semi-arid,Mustard (Brassica juncea) grown in semi-arid climates.,0.289,0.704
+CROP_0345,Mustard,Mustard_V06,Brassica juncea,2.15,446,39.1,92.0,alluvial,subtropical,Mustard (Brassica juncea) grown in subtropical climates.,0.801,0.74
+CROP_0241,Coffee,Coffee_V02,Coffea arabica,2.01,839,27.1,396.0,clay,continental,Tropical shrub whose seeds are roasted to produce coffee beverage.,0.523,
+CROP_0053,Millet,Millet_V04,Pennisetum glaucum,2.39,272,43.4,86.0,alluvial,temperate,Highly drought-resistant small-grain cereal grown in Africa and Asia.,0.632,
+CROP_0464,Fonio,Fonio_V05,Digitaria exilis,1.2,202,48.7,69.0,alluvial,semi-arid,Fonio (Digitaria exilis) grown in semi-arid climates.,0.109,0.3
+CROP_0299,Buckwheat,Buckwheat_V10,Fagopyrum esculentum,2.23,201,33.8,84.0,alluvial,arid,Fast-growing pseudo-cereal tolerant of poor soils.,0.11,
+CROP_0463,Fonio,Fonio_V04,Digitaria exilis,1.12,289,44.7,63.0,peaty,mediterranean,Fonio (Digitaria exilis) grown in mediterranean climates.,,0.818
+CROP_0315,Flaxseed,Flaxseed_V06,Linum usitatissimum,1.18,433,30.1,,silty,temperate,Flaxseed (Linum usitatissimum) grown in temperate climates.,0.502,0.711
+CROP_0350,Sesame,Sesame_V01,Sesamum indicum,0.95,158,48.8,87.0,sandy,arid,Sesame (Sesamum indicum) grown in arid climates.,,0.776
+CROP_0493,Winged Bean,Winged Bean_V04,Psophocarpus tetragonolobus,,949,37.2,112.0,laterite,mediterranean,Winged Bean (Psophocarpus tetragonolobus) grown in mediterranean climates.,0.731,0.882
+CROP_0059,Millet,Millet_V10,Pennisetum glaucum,2.65,291,43.3,75.0,chalky,mediterranean,Highly drought-resistant small-grain cereal grown in Africa and Asia.,0.673,0.6
+CROP_0328,Hemp,Hemp_V09,Cannabis sativa,1.59,494,31.6,83.0,sandy,mediterranean,Hemp (Cannabis sativa) grown in mediterranean climates.,,
+CROP_0183,Onion,Onion_V04,Allium cepa,11.76,229,36.4,98.0,sandy,arid,Bulb vegetable with pungent flavor. Grown in a wide range of climates.,,0.36
+CROP_0077,Rye,Rye_V08,Secale cereale,3.47,598,33.3,127.0,chalky,tropical,Hardy cereal that grows in poor soils and cold climates.,0.38,0.292
+CROP_0160,Potato,Potato_V01,Solanum tuberosum,23.42,434,24.4,88.0,chalky,continental,Cool-season tuber crop. Fourth largest food crop in the world.,0.466,0.818
+CROP_0357,Sesame,Sesame_V08,Sesamum indicum,0.7,213,45.2,91.0,peaty,semi-arid,Sesame (Sesamum indicum) grown in semi-arid climates.,0.752,
+CROP_0298,Buckwheat,Buckwheat_V09,Fagopyrum esculentum,1.51,410,29.0,,alluvial,mediterranean,Fast-growing pseudo-cereal tolerant of poor soils.,0.738,0.296
+CROP_0200,Cassava,Cassava_V01,Manihot esculenta,13.82,482,34.0,329.0,clay,highland,Starchy root crop highly tolerant of drought. Staple in sub-Saharan Africa.,0.935,
+CROP_0438,Pigeon Pea,Pigeon Pea_V09,Cajanus cajan,1.48,557,37.6,179.0,chalky,continental,Pigeon Pea (Cajanus cajan) grown in continental climates.,,
+CROP_0181,Onion,Onion_V02,Allium cepa,,212,36.8,101.0,loamy,arid,Bulb vegetable with pungent flavor. Grown in a wide range of climates.,0.657,
+CROP_0302,Teff,Teff_V03,Eragrostis tef,1.35,428,39.3,87.0,alluvial,subtropical,Teff (Eragrostis tef) grown in subtropical climates.,0.687,0.245
+CROP_0268,Cocoa,Cocoa_V09,Theobroma cacao,0.54,1516,32.6,377.0,laterite,temperate,Tropical tree whose seeds are used to produce chocolate.,0.743,0.639
+CROP_0281,Amaranth,Amaranth_V02,Amaranthus hypochondriacus,2.14,283,,68.0,alluvial,highland,Ancient grain crop with high protein content. Grows in warm climates.,,
+CROP_0005,Wheat,Wheat_V06,Triticum aestivum,3.85,350,40.5,125.0,chalky,semi-arid,High-yield cereal crop widely grown in temperate climates. Staple food for billions.,0.221,0.305
+CROP_0242,Coffee,Coffee_V03,Coffea arabica,2.19,805,24.9,311.0,silty,highland,Tropical shrub whose seeds are roasted to produce coffee beverage.,,0.283
+CROP_0056,Millet,Millet_V07,Pennisetum glaucum,2.23,282,45.3,91.0,loamy,mediterranean,Highly drought-resistant small-grain cereal grown in Africa and Asia.,0.516,0.311
+CROP_0204,Cassava,Cassava_V05,Manihot esculenta,14.48,540,,271.0,chalky,highland,Starchy root crop highly tolerant of drought. Staple in sub-Saharan Africa.,0.371,0.364
+CROP_0294,Buckwheat,Buckwheat_V05,Fagopyrum esculentum,1.97,433,29.3,,peaty,mediterranean,Fast-growing pseudo-cereal tolerant of poor soils.,,
+CROP_0049,Barley,Barley_V10,Hordeum vulgare,3.07,289,35.6,102.0,laterite,semi-arid,Hardy cereal used in brewing and animal feed. Tolerates cold well.,0.221,0.245
+CROP_0094,Chickpea,Chickpea_V05,Cicer arietinum,2.03,342,32.9,92.0,peaty,highland,Drought-tolerant legume widely grown in South Asia and the Mediterranean.,0.921,0.788
+CROP_0118,Pea,Pea_V09,Pisum sativum,2.28,327,26.2,78.0,loamy,continental,Cool-season legume grown for both fresh and dried seeds.,0.529,0.773
+CROP_0214,Yam,Yam_V05,Dioscorea rotundata,,448,42.4,246.0,clay,arid,Tropical tuber crop with high starch content. Important in West Africa.,,
+CROP_0239,Mango,Mango_V10,Mangifera indica,8.12,957,,173.0,sandy,temperate,"Tropical fruit tree valued for its sweet, juicy fruit.",0.644,
+CROP_0249,Coffee,Coffee_V10,Coffea arabica,1.82,1196,34.1,365.0,alluvial,tropical,Tropical shrub whose seeds are roasted to produce coffee beverage.,,0.484
+CROP_0196,Spinach,Spinach_V07,Spinacia oleracea,11.0,269,30.9,43.0,laterite,semi-arid,Cool-season leafy vegetable rich in iron and vitamins.,0.181,
+CROP_0271,Quinoa,Quinoa_V02,Chenopodium quinoa,,155,35.0,79.0,sandy,arid,Andean pseudo-cereal rich in complete protein. Tolerates cold and salinity.,0.67,
+CROP_0099,Chickpea,Chickpea_V10,Cicer arietinum,2.1,,43.1,103.0,clay,tropical,Drought-tolerant legume widely grown in South Asia and the Mediterranean.,,0.739
+CROP_0091,Chickpea,Chickpea_V02,Cicer arietinum,1.89,356,35.2,96.0,sandy,continental,Drought-tolerant legume widely grown in South Asia and the Mediterranean.,0.773,0.81
+CROP_0331,Canola,Canola_V02,Brassica napus,2.5,229,32.2,122.0,chalky,arid,Canola (Brassica napus) grown in arid climates.,0.434,
+CROP_0402,Sweet Potato,Sweet Potato_V03,Ipomoea batatas,14.89,265,43.6,127.0,loamy,arid,Sweet Potato (Ipomoea batatas) grown in arid climates.,0.604,
+CROP_0218,Yam,Yam_V09,Dioscorea rotundata,10.84,1224,42.7,258.0,clay,tropical,Tropical tuber crop with high starch content. Important in West Africa.,0.293,0.246
+CROP_0090,Chickpea,Chickpea_V01,Cicer arietinum,1.85,406,40.0,110.0,clay,subtropical,Drought-tolerant legume widely grown in South Asia and the Mediterranean.,0.92,0.652
+CROP_0453,Chia,Chia_V04,Salvia hispanica,0.95,369,31.5,98.0,alluvial,mediterranean,Chia (Salvia hispanica) grown in mediterranean climates.,,
+CROP_0238,Mango,Mango_V09,Mangifera indica,11.94,1241,42.4,201.0,laterite,subtropical,"Tropical fruit tree valued for its sweet, juicy fruit.",0.405,
+CROP_0113,Pea,Pea_V04,Pisum sativum,2.56,412,29.2,93.0,loamy,subtropical,Cool-season legume grown for both fresh and dried seeds.,0.59,
+CROP_0171,Tomato,Tomato_V02,Solanum lycopersicum,41.1,,24.6,84.0,sandy,highland,Warm-season fruit grown globally. Rich in lycopene and vitamin C.,0.483,0.24
+CROP_0334,Canola,Canola_V05,Brassica napus,2.65,589,32.7,105.0,alluvial,subtropical,Canola (Brassica napus) grown in subtropical climates.,0.683,
+CROP_0472,Lupin,Lupin_V03,Lupinus angustifolius,2.13,377,24.6,132.0,alluvial,highland,Lupin (Lupinus angustifolius) grown in highland climates.,0.137,
+CROP_0007,Wheat,Wheat_V08,Triticum aestivum,4.91,506,34.1,125.0,clay,temperate,High-yield cereal crop widely grown in temperate climates. Staple food for billions.,0.195,
+CROP_0304,Teff,Teff_V05,Eragrostis tef,1.41,295,32.5,80.0,clay,highland,Teff (Eragrostis tef) grown in highland climates.,,
+CROP_0019,Rice,Rice_V10,Oryza sativa,6.34,801,33.5,132.0,clay,mediterranean,Semi-aquatic cereal grown in flooded paddies. Primary food source in Asia.,,0.404
+CROP_0225,Banana,Banana_V06,Musa acuminata,30.23,,38.2,365.0,loamy,subtropical,Tropical fruit crop grown year-round. High in potassium.,0.215,
+CROP_0351,Sesame,Sesame_V02,Sesamum indicum,0.78,387,43.2,76.0,loamy,mediterranean,Sesame (Sesamum indicum) grown in mediterranean climates.,0.85,
+CROP_0224,Banana,Banana_V05,Musa acuminata,24.52,1919,40.8,400.0,silty,tropical,Tropical fruit crop grown year-round. High in potassium.,0.329,0.513
+CROP_0201,Cassava,Cassava_V02,Manihot esculenta,14.98,764,45.6,,loamy,tropical,Starchy root crop highly tolerant of drought. Staple in sub-Saharan Africa.,0.178,0.835
+CROP_0483,Velvet Bean,Velvet Bean_V04,Mucuna pruriens,2.98,697,39.4,155.0,loamy,mediterranean,Velvet Bean (Mucuna pruriens) grown in mediterranean climates.,0.677,
+CROP_0352,Sesame,Sesame_V03,Sesamum indicum,0.62,313,43.6,,silty,mediterranean,Sesame (Sesamum indicum) grown in mediterranean climates.,0.826,
+CROP_0100,Lentil,Lentil_V01,Lens culinaris,,462,39.1,90.0,clay,subtropical,Cool-season legume rich in protein. Important in South Asian and Middle Eastern diets.,0.117,
+CROP_0370,Jute,Jute_V01,Corchorus olitorius,2.09,1513,40.0,127.0,silty,subtropical,Jute (Corchorus olitorius) grown in subtropical climates.,0.811,0.286
+CROP_0264,Cocoa,Cocoa_V05,Theobroma cacao,0.54,1476,33.6,377.0,clay,temperate,Tropical tree whose seeds are used to produce chocolate.,0.628,0.919
+CROP_0180,Onion,Onion_V01,Allium cepa,11.26,461,24.8,116.0,alluvial,highland,Bulb vegetable with pungent flavor. Grown in a wide range of climates.,,0.687
+CROP_0476,Lupin,Lupin_V07,Lupinus angustifolius,2.43,318,32.6,122.0,sandy,semi-arid,Lupin (Lupinus angustifolius) grown in semi-arid climates.,0.498,
+CROP_0448,Black-eyed Pea,Black-eyed Pea_V09,Vigna unguiculata subsp.,1.41,406,42.5,77.0,alluvial,mediterranean,Black-eyed Pea (Vigna unguiculata subsp.) grown in mediterranean climates.,,0.34
+CROP_0428,Mung Bean,Mung Bean_V09,Vigna radiata,0.96,484,39.9,58.0,sandy,subtropical,Mung Bean (Vigna radiata) grown in subtropical climates.,0.862,
+CROP_0391,Tobacco,Tobacco_V02,Nicotiana tabacum,3.07,767,34.9,122.0,laterite,temperate,Tobacco (Nicotiana tabacum) grown in temperate climates.,,0.469
+CROP_0044,Barley,Barley_V05,Hordeum vulgare,3.26,224,39.9,125.0,silty,arid,Hardy cereal used in brewing and animal feed. Tolerates cold well.,,0.412
+CROP_0465,Fonio,Fonio_V06,Digitaria exilis,0.8,260,44.3,64.0,clay,mediterranean,Fonio (Digitaria exilis) grown in mediterranean climates.,,
+CROP_0002,Wheat,Wheat_V03,Triticum aestivum,5.19,641,38.1,137.0,peaty,subtropical,High-yield cereal crop widely grown in temperate climates. Staple food for billions.,0.422,
+CROP_0450,Chia,Chia_V01,Salvia hispanica,0.7,412,32.6,79.0,sandy,mediterranean,Chia (Salvia hispanica) grown in mediterranean climates.,0.263,
+CROP_0489,Velvet Bean,Velvet Bean_V10,Mucuna pruriens,3.01,882,41.5,136.0,loamy,tropical,Velvet Bean (Mucuna pruriens) grown in tropical climates.,,0.746
+CROP_0332,Canola,Canola_V03,Brassica napus,2.59,605,32.6,100.0,alluvial,tropical,Canola (Brassica napus) grown in tropical climates.,0.527,
+CROP_0307,Teff,Teff_V08,Eragrostis tef,1.32,439,41.6,100.0,clay,tropical,Teff (Eragrostis tef) grown in tropical climates.,,0.386
+CROP_0412,Cowpea,Cowpea_V03,Vigna unguiculata,1.79,553,45.3,89.0,silty,tropical,Cowpea (Vigna unguiculata) grown in tropical climates.,0.345,0.917
+CROP_0236,Mango,Mango_V07,Mangifera indica,8.15,794,35.7,176.0,clay,highland,"Tropical fruit tree valued for its sweet, juicy fruit.",0.506,0.204
+CROP_0449,Black-eyed Pea,Black-eyed Pea_V10,Vigna unguiculata subsp.,1.31,345,36.6,,loamy,continental,Black-eyed Pea (Vigna unguiculata subsp.) grown in continental climates.,,0.425
+CROP_0475,Lupin,Lupin_V06,Lupinus angustifolius,1.95,304,31.1,144.0,alluvial,semi-arid,Lupin (Lupinus angustifolius) grown in semi-arid climates.,0.177,0.517
+CROP_0177,Tomato,Tomato_V08,Solanum lycopersicum,41.55,503,25.7,88.0,sandy,highland,Warm-season fruit grown globally. Rich in lycopene and vitamin C.,0.639,0.86
+CROP_0233,Mango,Mango_V04,Mangifera indica,10.77,413,44.9,200.0,chalky,arid,"Tropical fruit tree valued for its sweet, juicy fruit.",,0.865
+CROP_0004,Wheat,Wheat_V05,Triticum aestivum,3.74,241,43.0,,silty,arid,High-yield cereal crop widely grown in temperate climates. Staple food for billions.,0.573,
+CROP_0425,Mung Bean,Mung Bean_V06,Vigna radiata,1.28,402,,57.0,peaty,continental,Mung Bean (Vigna radiata) grown in continental climates.,0.536,
+CROP_0482,Velvet Bean,Velvet Bean_V03,Mucuna pruriens,,,34.3,136.0,alluvial,highland,Velvet Bean (Mucuna pruriens) grown in highland climates.,0.584,0.825
+CROP_0245,Coffee,Coffee_V06,Coffea arabica,2.19,894,30.7,407.0,laterite,mediterranean,Tropical shrub whose seeds are roasted to produce coffee beverage.,0.242,0.299
+CROP_0117,Pea,Pea_V08,Pisum sativum,1.71,479,32.5,94.0,loamy,subtropical,Cool-season legume grown for both fresh and dried seeds.,0.5,0.603
+CROP_0265,Cocoa,Cocoa_V06,Theobroma cacao,0.6,1645,32.5,398.0,loamy,mediterranean,Tropical tree whose seeds are used to produce chocolate.,,0.233
+CROP_0377,Jute,Jute_V08,Corchorus olitorius,3.1,1469,39.8,106.0,loamy,subtropical,Jute (Corchorus olitorius) grown in subtropical climates.,0.509,0.718
+CROP_0383,Sisal,Sisal_V04,Agave sisalana,1.68,645,,351.0,alluvial,mediterranean,Sisal (Agave sisalana) grown in mediterranean climates.,0.7,0.556
+CROP_0388,Sisal,Sisal_V09,Agave sisalana,1.71,810,46.3,316.0,peaty,tropical,Sisal (Agave sisalana) grown in tropical climates.,,0.398
+CROP_0313,Flaxseed,Flaxseed_V04,Linum usitatissimum,1.04,322,26.0,95.0,loamy,highland,Flaxseed (Linum usitatissimum) grown in highland climates.,0.365,0.8
+CROP_0422,Mung Bean,Mung Bean_V03,Vigna radiata,1.08,,44.1,61.0,silty,arid,Mung Bean (Vigna radiata) grown in arid climates.,,0.643
+CROP_0133,Sunflower,Sunflower_V04,Helianthus annuus,2.11,549,35.5,98.0,chalky,mediterranean,Tall annual grown for edible oil and seeds. Tolerates dry conditions.,0.736,
+CROP_0175,Tomato,Tomato_V06,Solanum lycopersicum,42.32,586,29.3,98.0,sandy,continental,Warm-season fruit grown globally. Rich in lycopene and vitamin C.,0.585,0.599
+CROP_0324,Hemp,Hemp_V05,Cannabis sativa,2.23,550,31.3,82.0,loamy,mediterranean,Hemp (Cannabis sativa) grown in mediterranean climates.,0.542,0.276
+CROP_0413,Cowpea,Cowpea_V04,Vigna unguiculata,,422,,79.0,peaty,temperate,Cowpea (Vigna unguiculata) grown in temperate climates.,0.457,0.753
+CROP_0107,Lentil,Lentil_V08,Lens culinaris,1.36,426,39.8,77.0,laterite,subtropical,Cool-season legume rich in protein. Important in South Asian and Middle Eastern diets.,,0.588
+CROP_0221,Banana,Banana_V02,Musa acuminata,30.78,1196,34.1,410.0,laterite,continental,Tropical fruit crop grown year-round. High in potassium.,0.111,0.725
+CROP_0143,Cotton,Cotton_V04,Gossypium hirsutum,2.17,584,,139.0,sandy,continental,Fiber crop grown in tropical and subtropical climates. Also yields cottonseed oil.,0.482,
+CROP_0071,Rye,Rye_V02,Secale cereale,3.24,394,,107.0,clay,highland,Hardy cereal that grows in poor soils and cold climates.,,
+CROP_0478,Lupin,Lupin_V09,Lupinus angustifolius,2.24,445,29.1,154.0,clay,temperate,Lupin (Lupinus angustifolius) grown in temperate climates.,0.138,0.512
+CROP_0435,Pigeon Pea,Pigeon Pea_V06,Cajanus cajan,1.37,531,39.1,185.0,clay,temperate,Pigeon Pea (Cajanus cajan) grown in temperate climates.,,
+CROP_0359,Sesame,Sesame_V10,Sesamum indicum,,299,43.3,85.0,chalky,mediterranean,Sesame (Sesamum indicum) grown in mediterranean climates.,0.879,0.797
+CROP_0153,Sugarcane,Sugarcane_V04,Saccharum officinarum,54.13,1178,35.7,369.0,peaty,highland,Tall perennial grass grown in tropical climates for sugar and ethanol.,0.579,0.225
+CROP_0035,Sorghum,Sorghum_V06,Sorghum bicolor,4.81,180,48.7,83.0,loamy,arid,Drought-tolerant cereal ideal for arid and semi-arid regions.,0.464,0.85
+CROP_0385,Sisal,Sisal_V06,Agave sisalana,,442,48.0,344.0,silty,semi-arid,Sisal (Agave sisalana) grown in semi-arid climates.,0.109,0.206
+CROP_0082,Soybean,Soybean_V03,Glycine max,2.39,623,36.1,140.0,loamy,temperate,Nitrogen-fixing legume rich in protein and oil. Major global commodity.,,0.29
+CROP_0380,Sisal,Sisal_V01,Agave sisalana,1.73,622,41.1,319.0,peaty,temperate,Sisal (Agave sisalana) grown in temperate climates.,,
+CROP_0144,Cotton,Cotton_V05,Gossypium hirsutum,2.65,1006,45.7,146.0,silty,tropical,Fiber crop grown in tropical and subtropical climates. Also yields cottonseed oil.,0.278,0.88
+CROP_0261,Cocoa,Cocoa_V02,Theobroma cacao,0.42,1582,31.7,329.0,alluvial,mediterranean,Tropical tree whose seeds are used to produce chocolate.,,0.483
+CROP_0108,Lentil,Lentil_V09,Lens culinaris,1.22,378,30.8,100.0,silty,highland,Cool-season legume rich in protein. Important in South Asian and Middle Eastern diets.,,0.266
+CROP_0179,Tomato,Tomato_V10,Solanum lycopersicum,,737,33.3,89.0,peaty,subtropical,Warm-season fruit grown globally. Rich in lycopene and vitamin C.,,0.712
+CROP_0194,Spinach,Spinach_V05,Spinacia oleracea,9.82,411,,54.0,silty,mediterranean,Cool-season leafy vegetable rich in iron and vitamins.,,0.875
+CROP_0128,Groundnut,Groundnut_V09,Arachis hypogaea,2.23,,40.1,125.0,chalky,mediterranean,Tropical legume whose pods develop underground. Major oil and protein crop.,0.297,0.754
+CROP_0139,Sunflower,Sunflower_V10,Helianthus annuus,2.31,,42.1,122.0,loamy,tropical,Tall annual grown for edible oil and seeds. Tolerates dry conditions.,,0.355
+CROP_0471,Lupin,Lupin_V02,Lupinus angustifolius,84.4,663,34.5,120.0,silty,tropical,Lupin (Lupinus angustifolius) grown in tropical climates.,,
+CROP_0353,Sesame,Sesame_V04,Sesamum indicum,0.99,376,42.4,77.0,sandy,mediterranean,Sesame (Sesamum indicum) grown in mediterranean climates.,,0.442
+CROP_0306,Teff,Teff_V07,Eragrostis tef,1.67,,37.8,95.0,sandy,temperate,Teff (Eragrostis tef) grown in temperate climates.,,0.325
+CROP_0085,Soybean,Soybean_V06,Glycine max,3.37,735,40.9,142.0,silty,tropical,Nitrogen-fixing legume rich in protein and oil. Major global commodity.,0.793,
+CROP_0148,Cotton,Cotton_V09,Gossypium hirsutum,2.78,638,36.6,138.0,sandy,highland,Fiber crop grown in tropical and subtropical climates. Also yields cottonseed oil.,0.129,
+CROP_0323,Hemp,Hemp_V04,Cannabis sativa,,639,37.0,100.0,loamy,tropical,Hemp (Cannabis sativa) grown in tropical climates.,0.168,0.801
+CROP_0000,Wheat,Wheat_V01,Triticum aestivum,5.04,,38.6,105.0,loamy,tropical,High-yield cereal crop widely grown in temperate climates. Staple food for billions.,0.73,0.609
+CROP_0021,Maize,Maize_V02,Zea mays,6.77,256,42.6,88.0,loamy,arid,"Versatile crop used for food, feed, and biofuel. Thrives in warm climates.",,
+CROP_0467,Fonio,Fonio_V08,Digitaria exilis,0.88,255,43.9,69.0,sandy,continental,Fonio (Digitaria exilis) grown in continental climates.,0.927,0.411
+CROP_0309,Teff,Teff_V10,Eragrostis tef,,321,35.4,84.0,chalky,mediterranean,Teff (Eragrostis tef) grown in mediterranean climates.,,0.317
+CROP_0216,Yam,Yam_V07,Dioscorea rotundata,11.62,1162,42.9,210.0,peaty,tropical,Tropical tuber crop with high starch content. Important in West Africa.,0.276,0.679
+CROP_0275,Quinoa,Quinoa_V06,Chenopodium quinoa,,437,36.3,92.0,loamy,tropical,Andean pseudo-cereal rich in complete protein. Tolerates cold and salinity.,0.754,
+CROP_0456,Chia,Chia_V07,Salvia hispanica,0.81,442,34.8,76.0,clay,subtropical,Chia (Salvia hispanica) grown in subtropical climates.,,0.896
+CROP_0354,Sesame,Sesame_V05,Sesamum indicum,0.73,477,45.8,82.0,peaty,tropical,Sesame (Sesamum indicum) grown in tropical climates.,0.149,0.629
+CROP_0433,Pigeon Pea,Pigeon Pea_V04,Cajanus cajan,1.66,684,38.7,193.0,silty,temperate,Pigeon Pea (Cajanus cajan) grown in temperate climates.,0.104,
+CROP_0108,Lentil,Lentil_V09,Lens culinaris,1.22,378,30.8,100.0,silty,highland,Cool-season legume rich in protein. Important in South Asian and Middle Eastern diets.,,0.266
+CROP_0431,Pigeon Pea,Pigeon Pea_V02,Cajanus cajan,1.15,,44.4,178.0,clay,semi-arid,Pigeon Pea (Cajanus cajan) grown in semi-arid climates.,0.872,0.232
+CROP_0104,Lentil,Lentil_V05,Lens culinaris,1.18,548,41.3,91.0,laterite,tropical,Cool-season legume rich in protein. Important in South Asian and Middle Eastern diets.,0.373,0.26
+CROP_0256,Tea,Tea_V07,Camellia sinensis,2.55,1618,30.2,348.0,silty,subtropical,Evergreen shrub grown in highland tropics for its processed leaves.,0.672,
+CROP_0042,Barley,Barley_V03,Hordeum vulgare,3.01,480,33.0,118.0,silty,temperate,Hardy cereal used in brewing and animal feed. Tolerates cold well.,0.687,0.684
+CROP_0228,Banana,Banana_V09,Musa acuminata,30.2,1331,38.9,384.0,laterite,mediterranean,Tropical fruit crop grown year-round. High in potassium.,0.503,0.299
+CROP_0317,Flaxseed,Flaxseed_V08,Linum usitatissimum,1.25,423,30.8,89.0,loamy,temperate,Flaxseed (Linum usitatissimum) grown in temperate climates.,0.755,
+CROP_0290,Buckwheat,Buckwheat_V01,Fagopyrum esculentum,1.41,313,24.3,68.0,clay,continental,Fast-growing pseudo-cereal tolerant of poor soils.,0.427,0.938
+CROP_0355,Sesame,Sesame_V06,Sesamum indicum,0.84,331,43.1,103.0,laterite,mediterranean,Sesame (Sesamum indicum) grown in mediterranean climates.,,0.297
+CROP_0064,Oat,Oat_V05,Avena sativa,3.73,538,31.1,105.0,alluvial,temperate,Cool-season cereal valued for human nutrition and livestock feed.,0.782,
+CROP_0284,Amaranth,Amaranth_V05,Amaranthus hypochondriacus,2.63,285,39.6,82.0,sandy,continental,Ancient grain crop with high protein content. Grows in warm climates.,0.846,
+CROP_0126,Groundnut,Groundnut_V07,Arachis hypogaea,2.14,604,,122.0,alluvial,mediterranean,Tropical legume whose pods develop underground. Major oil and protein crop.,,
+CROP_0051,Millet,Millet_V02,Pennisetum glaucum,2.6,324,42.7,80.0,peaty,temperate,Highly drought-resistant small-grain cereal grown in Africa and Asia.,0.476,0.409
+CROP_0333,Canola,Canola_V04,Brassica napus,1.96,379,31.3,129.0,silty,semi-arid,Canola (Brassica napus) grown in semi-arid climates.,,0.704
+CROP_0421,Mung Bean,Mung Bean_V02,Vigna radiata,1.03,452,35.0,63.0,clay,highland,Mung Bean (Vigna radiata) grown in highland climates.,0.476,0.323
+CROP_0326,Hemp,Hemp_V07,Cannabis sativa,2.05,689,36.4,87.0,chalky,subtropical,Hemp (Cannabis sativa) grown in subtropical climates.,0.638,0.82
+CROP_0393,Tobacco,Tobacco_V04,Nicotiana tabacum,2.05,572,31.9,123.0,silty,highland,Tobacco (Nicotiana tabacum) grown in highland climates.,0.516,0.247
+CROP_0436,Pigeon Pea,Pigeon Pea_V07,Cajanus cajan,1.26,621,36.0,158.0,chalky,highland,Pigeon Pea (Cajanus cajan) grown in highland climates.,,0.694
+CROP_0321,Hemp,Hemp_V02,Cannabis sativa,2.16,607,34.5,90.0,clay,subtropical,Hemp (Cannabis sativa) grown in subtropical climates.,0.523,
+CROP_0497,Winged Bean,Winged Bean_V08,Psophocarpus tetragonolobus,1.8,662,41.3,122.0,chalky,semi-arid,Winged Bean (Psophocarpus tetragonolobus) grown in semi-arid climates.,0.219,0.483
+CROP_0247,Coffee,Coffee_V08,Coffea arabica,2.2,1138,34.1,373.0,loamy,subtropical,Tropical shrub whose seeds are roasted to produce coffee beverage.,,0.933
+CROP_0033,Sorghum,Sorghum_V04,Sorghum bicolor,4.09,307,38.8,92.0,chalky,continental,Drought-tolerant cereal ideal for arid and semi-arid regions.,,0.638
+CROP_0356,Sesame,Sesame_V07,Sesamum indicum,0.6,300,43.5,79.0,silty,mediterranean,Sesame (Sesamum indicum) grown in mediterranean climates.,0.821,
+CROP_0283,Amaranth,Amaranth_V04,Amaranthus hypochondriacus,,176,44.7,,sandy,arid,Ancient grain crop with high protein content. Grows in warm climates.,0.884,0.647
+CROP_0237,Mango,Mango_V08,Mangifera indica,10.63,832,40.8,171.0,loamy,temperate,"Tropical fruit tree valued for its sweet, juicy fruit.",,0.488
+CROP_0371,Jute,Jute_V02,Corchorus olitorius,2.28,1753,39.2,109.0,laterite,tropical,Jute (Corchorus olitorius) grown in tropical climates.,0.218,
+CROP_0031,Sorghum,Sorghum_V02,Sorghum bicolor,4.9,352,38.5,101.0,chalky,highland,Drought-tolerant cereal ideal for arid and semi-arid regions.,,
+CROP_0137,Sunflower,Sunflower_V08,Helianthus annuus,2.49,521,35.5,123.0,chalky,continental,Tall annual grown for edible oil and seeds. Tolerates dry conditions.,,0.712
+CROP_0367,Safflower,Safflower_V08,Carthamus tinctorius,1.64,335,35.9,101.0,peaty,highland,Safflower (Carthamus tinctorius) grown in highland climates.,0.29,0.846
+CROP_0197,Spinach,Spinach_V08,Spinacia oleracea,12.13,387,27.3,47.0,chalky,mediterranean,Cool-season leafy vegetable rich in iron and vitamins.,,0.375
+CROP_0454,Chia,Chia_V05,Salvia hispanica,0.76,444,31.2,90.0,alluvial,mediterranean,Chia (Salvia hispanica) grown in mediterranean climates.,0.695,
+CROP_0260,Cocoa,Cocoa_V01,Theobroma cacao,0.53,1626,34.5,401.0,silty,mediterranean,Tropical tree whose seeds are used to produce chocolate.,0.875,0.728
+CROP_0252,Tea,Tea_V03,Camellia sinensis,3.49,1777,30.2,367.0,chalky,subtropical,Evergreen shrub grown in highland tropics for its processed leaves.,,0.234
+CROP_0121,Groundnut,Groundnut_V02,Arachis hypogaea,2.87,528,36.8,102.0,peaty,continental,Tropical legume whose pods develop underground. Major oil and protein crop.,0.503,
+CROP_0300,Teff,Teff_V01,Eragrostis tef,1.4,315,30.8,95.0,chalky,highland,Teff (Eragrostis tef) grown in highland climates.,,
+CROP_0305,Teff,Teff_V06,Eragrostis tef,1.36,230,39.1,93.0,chalky,semi-arid,Teff (Eragrostis tef) grown in semi-arid climates.,0.331,
+CROP_0122,Groundnut,Groundnut_V03,Arachis hypogaea,2.9,457,36.3,127.0,sandy,continental,Tropical legume whose pods develop underground. Major oil and protein crop.,0.262,0.531
+CROP_0103,Lentil,Lentil_V04,Lens culinaris,1.33,414,34.7,87.0,chalky,temperate,Cool-season legume rich in protein. Important in South Asian and Middle Eastern diets.,0.474,
+CROP_0026,Maize,Maize_V07,Zea mays,5.6,397,43.7,103.0,chalky,semi-arid,"Versatile crop used for food, feed, and biofuel. Thrives in warm climates.",0.664,0.293
+CROP_0397,Tobacco,Tobacco_V08,Nicotiana tabacum,2.83,863,37.3,106.0,silty,subtropical,Tobacco (Nicotiana tabacum) grown in subtropical climates.,,
+CROP_0192,Spinach,Spinach_V03,Spinacia oleracea,10.26,225,32.0,48.0,loamy,arid,Cool-season leafy vegetable rich in iron and vitamins.,0.374,0.512
+CROP_0132,Sunflower,Sunflower_V03,Helianthus annuus,1.76,575,35.9,115.0,loamy,mediterranean,Tall annual grown for edible oil and seeds. Tolerates dry conditions.,0.496,0.32
+CROP_0165,Potato,Potato_V06,Solanum tuberosum,20.11,503,26.3,92.0,silty,mediterranean,Cool-season tuber crop. Fourth largest food crop in the world.,,
+CROP_0211,Yam,Yam_V02,Dioscorea rotundata,12.18,500,43.0,221.0,clay,semi-arid,Tropical tuber crop with high starch content. Important in West Africa.,0.935,0.326
+CROP_0494,Winged Bean,Winged Bean_V05,Psophocarpus tetragonolobus,,703,41.1,116.0,alluvial,semi-arid,Winged Bean (Psophocarpus tetragonolobus) grown in semi-arid climates.,,0.426
+CROP_0163,Potato,Potato_V04,Solanum tuberosum,22.89,218,33.0,89.0,laterite,arid,Cool-season tuber crop. Fourth largest food crop in the world.,0.441,0.58
+CROP_0366,Safflower,Safflower_V07,Carthamus tinctorius,1.36,345,36.9,115.0,chalky,highland,Safflower (Carthamus tinctorius) grown in highland climates.,0.553,0.93
+CROP_0199,Spinach,Spinach_V10,Spinacia oleracea,7.96,,27.4,50.0,sandy,subtropical,Cool-season leafy vegetable rich in iron and vitamins.,0.676,
+CROP_0152,Sugarcane,Sugarcane_V03,Saccharum officinarum,74.79,1432,32.3,364.0,loamy,highland,Tall perennial grass grown in tropical climates for sugar and ethanol.,,0.448
+CROP_0029,Maize,Maize_V10,Zea mays,6.69,447,37.2,114.0,silty,mediterranean,"Versatile crop used for food, feed, and biofuel. Thrives in warm climates.",0.62,0.776
+CROP_0013,Rice,Rice_V04,Oryza sativa,4.55,980,36.8,146.0,clay,subtropical,Semi-aquatic cereal grown in flooded paddies. Primary food source in Asia.,,0.387
+CROP_0375,Jute,Jute_V06,Corchorus olitorius,2.69,1072,37.5,125.0,clay,temperate,Jute (Corchorus olitorius) grown in temperate climates.,0.929,0.302
+CROP_0444,Black-eyed Pea,Black-eyed Pea_V05,Vigna unguiculata subsp.,1.54,495,43.7,,clay,tropical,Black-eyed Pea (Vigna unguiculata subsp.) grown in tropical climates.,0.132,
+CROP_0314,Flaxseed,Flaxseed_V05,Linum usitatissimum,1.37,349,29.9,90.0,peaty,temperate,Flaxseed (Linum usitatissimum) grown in temperate climates.,0.815,0.813
+CROP_0030,Sorghum,Sorghum_V01,Sorghum bicolor,4.79,194,49.5,102.0,loamy,arid,Drought-tolerant cereal ideal for arid and semi-arid regions.,,
+CROP_0364,Safflower,Safflower_V05,Carthamus tinctorius,1.33,283,34.5,125.0,clay,highland,Safflower (Carthamus tinctorius) grown in highland climates.,0.576,0.277
+CROP_0347,Mustard,Mustard_V08,Brassica juncea,2.05,320,31.7,84.0,peaty,continental,Mustard (Brassica juncea) grown in continental climates.,0.881,
+CROP_0208,Cassava,Cassava_V09,Manihot esculenta,9.13,739,44.7,324.0,loamy,subtropical,Starchy root crop highly tolerant of drought. Staple in sub-Saharan Africa.,,0.846
+CROP_0157,Sugarcane,Sugarcane_V08,Saccharum officinarum,55.7,2039,40.8,355.0,clay,subtropical,Tall perennial grass grown in tropical climates for sugar and ethanol.,,0.265
+CROP_0382,Sisal,Sisal_V03,Agave sisalana,1.7,498,37.8,380.0,laterite,highland,Sisal (Agave sisalana) grown in highland climates.,,0.751
+CROP_0459,Chia,Chia_V10,Salvia hispanica,0.76,208,37.3,78.0,loamy,arid,Chia (Salvia hispanica) grown in arid climates.,0.234,0.587
+CROP_0130,Sunflower,Sunflower_V01,Helianthus annuus,2.35,535,30.8,97.0,sandy,highland,Tall annual grown for edible oil and seeds. Tolerates dry conditions.,0.238,0.544
+CROP_0483,Velvet Bean,Velvet Bean_V04,Mucuna pruriens,2.98,697,39.4,155.0,loamy,mediterranean,Velvet Bean (Mucuna pruriens) grown in mediterranean climates.,0.677,
+CROP_0495,Winged Bean,Winged Bean_V06,Psophocarpus tetragonolobus,1.59,914,37.1,129.0,silty,mediterranean,Winged Bean (Psophocarpus tetragonolobus) grown in mediterranean climates.,0.236,0.221
+CROP_0146,Cotton,Cotton_V07,Gossypium hirsutum,2.78,606,35.7,163.0,chalky,highland,Fiber crop grown in tropical and subtropical climates. Also yields cottonseed oil.,,0.309
+CROP_0086,Soybean,Soybean_V07,Glycine max,3.16,534,30.8,146.0,alluvial,highland,Nitrogen-fixing legume rich in protein and oil. Major global commodity.,,0.676
+CROP_0408,Sweet Potato,Sweet Potato_V09,Ipomoea batatas,12.64,333,42.5,127.0,laterite,arid,Sweet Potato (Ipomoea batatas) grown in arid climates.,0.101,0.67
+CROP_0050,Millet,Millet_V01,Pennisetum glaucum,3.05,300,45.0,69.0,laterite,mediterranean,Highly drought-resistant small-grain cereal grown in Africa and Asia.,0.134,0.524
+CROP_0058,Millet,Millet_V09,Pennisetum glaucum,2.5,308,45.5,88.0,sandy,temperate,Highly drought-resistant small-grain cereal grown in Africa and Asia.,,0.594
+CROP_0046,Barley,Barley_V07,Hordeum vulgare,4.41,393,27.3,114.0,clay,highland,Hardy cereal used in brewing and animal feed. Tolerates cold well.,0.146,0.312
+CROP_0131,Sunflower,Sunflower_V02,Helianthus annuus,2.33,301,40.3,115.0,laterite,arid,Tall annual grown for edible oil and seeds. Tolerates dry conditions.,0.257,0.305
+CROP_0195,Spinach,Spinach_V06,Spinacia oleracea,7.51,419,,53.0,chalky,temperate,Cool-season leafy vegetable rich in iron and vitamins.,0.188,
+CROP_0162,Potato,Potato_V03,Solanum tuberosum,24.53,247,31.8,88.0,loamy,arid,Cool-season tuber crop. Fourth largest food crop in the world.,0.348,
+CROP_0270,Quinoa,Quinoa_V01,Chenopodium quinoa,2.05,366,31.5,76.0,loamy,subtropical,Andean pseudo-cereal rich in complete protein. Tolerates cold and salinity.,0.607,0.603
+CROP_0423,Mung Bean,Mung Bean_V04,Vigna radiata,1.01,217,44.2,,silty,arid,Mung Bean (Vigna radiata) grown in arid climates.,,
+CROP_0212,Yam,Yam_V03,Dioscorea rotundata,8.75,696,38.0,211.0,silty,mediterranean,Tropical tuber crop with high starch content. Important in West Africa.,0.101,0.489
+CROP_0394,Tobacco,Tobacco_V05,Nicotiana tabacum,1.95,760,33.2,106.0,chalky,temperate,Tobacco (Nicotiana tabacum) grown in temperate climates.,0.786,0.7
+CROP_0223,Banana,Banana_V04,Musa acuminata,28.44,1203,34.8,315.0,loamy,continental,Tropical fruit crop grown year-round. High in potassium.,0.504,0.401
+CROP_0174,Tomato,Tomato_V05,Solanum lycopersicum,47.5,361,33.1,99.0,peaty,semi-arid,Warm-season fruit grown globally. Rich in lycopene and vitamin C.,0.174,0.849
+CROP_0011,Rice,Rice_V02,Oryza sativa,3.92,669,36.2,130.0,silty,semi-arid,Semi-aquatic cereal grown in flooded paddies. Primary food source in Asia.,0.127,0.448
+CROP_0251,Tea,Tea_V02,Camellia sinensis,2.8,1014,22.9,360.0,chalky,highland,Evergreen shrub grown in highland tropics for its processed leaves.,0.576,
+CROP_0432,Pigeon Pea,Pigeon Pea_V03,Cajanus cajan,1.63,361,42.6,193.0,sandy,semi-arid,Pigeon Pea (Cajanus cajan) grown in semi-arid climates.,0.336,
+CROP_0492,Winged Bean,Winged Bean_V03,Psophocarpus tetragonolobus,1.58,850,37.9,,clay,temperate,Winged Bean (Psophocarpus tetragonolobus) grown in temperate climates.,0.152,0.769
+CROP_0205,Cassava,Cassava_V06,Manihot esculenta,9.6,440,43.1,328.0,sandy,semi-arid,Starchy root crop highly tolerant of drought. Staple in sub-Saharan Africa.,0.88,0.242
+CROP_0164,Potato,Potato_V05,Solanum tuberosum,22.69,733,29.4,93.0,clay,tropical,Cool-season tuber crop. Fourth largest food crop in the world.,0.138,
+CROP_0458,Chia,Chia_V09,Salvia hispanica,0.88,,,92.0,sandy,tropical,Chia (Salvia hispanica) grown in tropical climates.,0.791,0.753
+CROP_0273,Quinoa,Quinoa_V04,Chenopodium quinoa,2.07,288,30.3,88.0,sandy,mediterranean,Andean pseudo-cereal rich in complete protein. Tolerates cold and salinity.,,0.385
+CROP_0411,Cowpea,Cowpea_V02,Vigna unguiculata,1.17,346,39.8,80.0,peaty,continental,Cowpea (Vigna unguiculata) grown in continental climates.,0.805,0.553
+CROP_0227,Banana,Banana_V08,Musa acuminata,24.95,1610,40.0,385.0,chalky,subtropical,Tropical fruit crop grown year-round. High in potassium.,0.342,0.49
+CROP_0296,Buckwheat,Buckwheat_V07,Fagopyrum esculentum,1.55,466,29.7,85.0,chalky,subtropical,Fast-growing pseudo-cereal tolerant of poor soils.,,0.343
+CROP_0361,Safflower,Safflower_V02,Carthamus tinctorius,1.21,380,42.1,123.0,sandy,mediterranean,Safflower (Carthamus tinctorius) grown in mediterranean climates.,0.477,0.219
+CROP_0125,Groundnut,Groundnut_V06,Arachis hypogaea,2.03,579,38.5,137.0,peaty,mediterranean,Tropical legume whose pods develop underground. Major oil and protein crop.,0.796,0.916
+CROP_0105,Lentil,Lentil_V06,Lens culinaris,1.59,373,35.6,97.0,chalky,temperate,Cool-season legume rich in protein. Important in South Asian and Middle Eastern diets.,,0.703
+CROP_0140,Cotton,Cotton_V01,Gossypium hirsutum,1.99,577,39.5,138.0,alluvial,continental,Fiber crop grown in tropical and subtropical climates. Also yields cottonseed oil.,0.528,0.417
+CROP_0398,Tobacco,Tobacco_V09,Nicotiana tabacum,1.89,628,31.0,108.0,sandy,continental,Tobacco (Nicotiana tabacum) grown in continental climates.,0.176,
+CROP_0092,Chickpea,Chickpea_V03,Cicer arietinum,1.37,297,37.8,95.0,chalky,continental,Drought-tolerant legume widely grown in South Asia and the Mediterranean.,0.751,0.344
+CROP_0272,Quinoa,Quinoa_V03,Chenopodium quinoa,1.6,448,34.9,85.0,peaty,tropical,Andean pseudo-cereal rich in complete protein. Tolerates cold and salinity.,0.209,0.692
+CROP_0337,Canola,Canola_V08,Brassica napus,1.9,666,31.6,105.0,clay,subtropical,Canola (Brassica napus) grown in subtropical climates.,,0.932
+CROP_0061,Oat,Oat_V02,Avena sativa,2.63,581,33.3,125.0,laterite,subtropical,Cool-season cereal valued for human nutrition and livestock feed.,,0.259
+CROP_0009,Wheat,Wheat_V10,Triticum aestivum,3.51,557,37.8,105.0,silty,mediterranean,High-yield cereal crop widely grown in temperate climates. Staple food for billions.,0.513,
+CROP_0257,Tea,Tea_V08,Camellia sinensis,3.12,1767,,384.0,alluvial,subtropical,Evergreen shrub grown in highland tropics for its processed leaves.,0.86,
+CROP_0462,Fonio,Fonio_V03,Digitaria exilis,0.84,428,47.1,70.0,chalky,tropical,Fonio (Digitaria exilis) grown in tropical climates.,0.757,0.896
+CROP_0384,Sisal,Sisal_V05,Agave sisalana,1.81,625,43.8,357.0,clay,temperate,Sisal (Agave sisalana) grown in temperate climates.,0.88,0.844
+CROP_0096,Chickpea,Chickpea_V07,Cicer arietinum,1.75,176,45.3,87.0,peaty,arid,Drought-tolerant legume widely grown in South Asia and the Mediterranean.,0.874,0.813
+CROP_0080,Soybean,Soybean_V01,Glycine max,2.69,,38.5,138.0,laterite,semi-arid,Nitrogen-fixing legume rich in protein and oil. Major global commodity.,0.76,
+CROP_0291,Buckwheat,Buckwheat_V02,Fagopyrum esculentum,1.36,378,25.7,80.0,alluvial,highland,Fast-growing pseudo-cereal tolerant of poor soils.,0.266,0.788
+CROP_0027,Maize,Maize_V08,Zea mays,6.28,337,43.0,90.0,laterite,semi-arid,"Versatile crop used for food, feed, and biofuel. Thrives in warm climates.",0.584,0.505
+CROP_0387,Sisal,Sisal_V08,Agave sisalana,1.65,278,47.9,412.0,clay,arid,Sisal (Agave sisalana) grown in arid climates.,0.643,
+CROP_0295,Buckwheat,Buckwheat_V06,Fagopyrum esculentum,2.07,259,31.4,80.0,silty,semi-arid,Fast-growing pseudo-cereal tolerant of poor soils.,0.696,
+CROP_0277,Quinoa,Quinoa_V08,Chenopodium quinoa,1.66,,36.3,100.0,alluvial,arid,Andean pseudo-cereal rich in complete protein. Tolerates cold and salinity.,,
+CROP_0316,Flaxseed,Flaxseed_V07,Linum usitatissimum,1.28,364,32.6,110.0,alluvial,mediterranean,Flaxseed (Linum usitatissimum) grown in mediterranean climates.,,0.285
+CROP_0098,Chickpea,Chickpea_V09,Cicer arietinum,1.37,320,36.6,113.0,clay,temperate,Drought-tolerant legume widely grown in South Asia and the Mediterranean.,0.618,0.517
+CROP_0043,Barley,Barley_V04,Hordeum vulgare,3.9,515,38.0,111.0,alluvial,subtropical,Hardy cereal used in brewing and animal feed. Tolerates cold well.,0.399,0.54
+CROP_0286,Amaranth,Amaranth_V07,Amaranthus hypochondriacus,104.1,161,47.4,74.0,peaty,arid,Ancient grain crop with high protein content. Grows in warm climates.,,
+CROP_0329,Hemp,Hemp_V10,Cannabis sativa,1.67,659,35.8,92.0,alluvial,subtropical,Hemp (Cannabis sativa) grown in subtropical climates.,,0.646
+CROP_0063,Oat,Oat_V04,Avena sativa,4.0,,29.4,110.0,silty,mediterranean,Cool-season cereal valued for human nutrition and livestock feed.,,0.422
+CROP_0461,Fonio,Fonio_V02,Digitaria exilis,1.22,237,48.6,72.0,loamy,semi-arid,Fonio (Digitaria exilis) grown in semi-arid climates.,0.871,
+CROP_0287,Amaranth,Amaranth_V08,Amaranthus hypochondriacus,2.39,216,43.7,82.0,chalky,semi-arid,Ancient grain crop with high protein content. Grows in warm climates.,,0.602
+CROP_0469,Fonio,Fonio_V10,Digitaria exilis,1.1,294,47.0,78.0,sandy,mediterranean,Fonio (Digitaria exilis) grown in mediterranean climates.,0.135,
+CROP_0424,Mung Bean,Mung Bean_V05,Vigna radiata,1.29,453,33.7,,clay,highland,Mung Bean (Vigna radiata) grown in highland climates.,0.685,0.384
+CROP_0395,Tobacco,Tobacco_V06,Nicotiana tabacum,,599,36.6,124.0,sandy,temperate,Tobacco (Nicotiana tabacum) grown in temperate climates.,,0.687
+CROP_0407,Sweet Potato,Sweet Potato_V08,Ipomoea batatas,18.37,534,35.2,125.0,laterite,temperate,Sweet Potato (Ipomoea batatas) grown in temperate climates.,,0.56
+CROP_0322,Hemp,Hemp_V03,Cannabis sativa,2.37,228,37.9,79.0,sandy,arid,Hemp (Cannabis sativa) grown in arid climates.,0.585,0.827
+CROP_0292,Buckwheat,Buckwheat_V03,Fagopyrum esculentum,2.25,,33.4,77.0,clay,arid,Fast-growing pseudo-cereal tolerant of poor soils.,0.598,0.588
+CROP_0012,Rice,Rice_V03,Oryza sativa,5.94,885,28.8,131.0,silty,highland,Semi-aquatic cereal grown in flooded paddies. Primary food source in Asia.,,0.518
+CROP_0362,Safflower,Safflower_V03,Carthamus tinctorius,,369,44.9,110.0,sandy,subtropical,Safflower (Carthamus tinctorius) grown in subtropical climates.,0.944,
+CROP_0084,Soybean,Soybean_V05,Glycine max,3.26,310,39.4,143.0,alluvial,arid,Nitrogen-fixing legume rich in protein and oil. Major global commodity.,0.307,
+CROP_0446,Black-eyed Pea,Black-eyed Pea_V07,Vigna unguiculata subsp.,1.39,320,42.3,82.0,alluvial,semi-arid,Black-eyed Pea (Vigna unguiculata subsp.) grown in semi-arid climates.,0.282,0.399
+CROP_0330,Canola,Canola_V01,Brassica napus,,666,32.5,105.0,laterite,subtropical,Canola (Brassica napus) grown in subtropical climates.,,0.652
+CROP_0142,Cotton,Cotton_V03,Gossypium hirsutum,2.53,613,37.2,144.0,chalky,continental,Fiber crop grown in tropical and subtropical climates. Also yields cottonseed oil.,,0.381
+CROP_0376,Jute,Jute_V07,Corchorus olitorius,2.51,609,41.8,114.0,alluvial,arid,Jute (Corchorus olitorius) grown in arid climates.,0.258,0.653
+CROP_0226,Banana,Banana_V07,Musa acuminata,36.27,,31.1,400.0,loamy,highland,Tropical fruit crop grown year-round. High in potassium.,,0.677
+CROP_0343,Mustard,Mustard_V04,Brassica juncea,1.56,228,37.3,97.0,silty,semi-arid,Mustard (Brassica juncea) grown in semi-arid climates.,0.214,
+CROP_0023,Maize,Maize_V04,Zea mays,4.81,371,41.5,86.0,peaty,semi-arid,"Versatile crop used for food, feed, and biofuel. Thrives in warm climates.",,0.35
+CROP_0276,Quinoa,Quinoa_V07,Chenopodium quinoa,2.39,,29.4,80.0,silty,continental,Andean pseudo-cereal rich in complete protein. Tolerates cold and salinity.,0.526,0.268
+CROP_0173,Tomato,Tomato_V04,Solanum lycopersicum,41.45,502,26.2,103.0,clay,highland,Warm-season fruit grown globally. Rich in lycopene and vitamin C.,0.561,0.768
+CROP_0202,Cassava,Cassava_V03,Manihot esculenta,9.18,,36.7,274.0,alluvial,continental,Starchy root crop highly tolerant of drought. Staple in sub-Saharan Africa.,,0.41
+CROP_0119,Pea,Pea_V10,Pisum sativum,2.48,437,31.0,90.0,chalky,subtropical,Cool-season legume grown for both fresh and dried seeds.,0.139,0.303
+CROP_0198,Spinach,Spinach_V09,Spinacia oleracea,8.1,460,29.1,49.0,laterite,subtropical,Cool-season leafy vegetable rich in iron and vitamins.,0.494,
+CROP_0209,Cassava,Cassava_V10,Manihot esculenta,13.39,294,46.6,298.0,sandy,arid,Starchy root crop highly tolerant of drought. Staple in sub-Saharan Africa.,0.37,0.73
+CROP_0441,Black-eyed Pea,Black-eyed Pea_V02,Vigna unguiculata subsp.,1.0,366,37.4,70.0,loamy,highland,Black-eyed Pea (Vigna unguiculata subsp.) grown in highland climates.,0.7,0.569
+CROP_0340,Mustard,Mustard_V01,Brassica juncea,1.57,238,40.9,101.0,laterite,semi-arid,Mustard (Brassica juncea) grown in semi-arid climates.,0.38,0.607
+CROP_0319,Flaxseed,Flaxseed_V10,Linum usitatissimum,1.44,199,35.8,93.0,peaty,arid,Flaxseed (Linum usitatissimum) grown in arid climates.,0.692,0.342
+CROP_0409,Sweet Potato,Sweet Potato_V10,Ipomoea batatas,,399,41.7,,clay,semi-arid,Sweet Potato (Ipomoea batatas) grown in semi-arid climates.,0.874,0.473
+CROP_0045,Barley,Barley_V06,Hordeum vulgare,4.7,457,34.8,97.0,loamy,mediterranean,Hardy cereal used in brewing and animal feed. Tolerates cold well.,,
+CROP_0166,Potato,Potato_V07,Solanum tuberosum,16.16,509,21.6,84.0,clay,continental,Cool-season tuber crop. Fourth largest food crop in the world.,0.487,0.355
+CROP_0372,Jute,Jute_V03,Corchorus olitorius,2.13,1202,31.2,130.0,silty,highland,Jute (Corchorus olitorius) grown in highland climates.,0.678,0.889
+CROP_0443,Black-eyed Pea,Black-eyed Pea_V04,Vigna unguiculata subsp.,1.5,492,,77.0,chalky,subtropical,Black-eyed Pea (Vigna unguiculata subsp.) grown in subtropical climates.,,0.521
+CROP_0076,Rye,Rye_V07,Secale cereale,2.76,290,31.7,,laterite,semi-arid,Hardy cereal that grows in poor soils and cold climates.,0.463,
+CROP_0229,Banana,Banana_V10,Musa acuminata,35.93,1327,,334.0,laterite,mediterranean,Tropical fruit crop grown year-round. High in potassium.,0.357,0.59
+CROP_0341,Mustard,Mustard_V02,Brassica juncea,2.25,217,39.6,101.0,laterite,arid,Mustard (Brassica juncea) grown in arid climates.,0.88,0.438
+CROP_0230,Mango,Mango_V01,Mangifera indica,10.92,895,40.3,167.0,peaty,mediterranean,"Tropical fruit tree valued for its sweet, juicy fruit.",0.376,
+CROP_0389,Sisal,Sisal_V10,Agave sisalana,1.29,313,49.7,388.0,laterite,arid,Sisal (Agave sisalana) grown in arid climates.,,0.255
+CROP_0235,Mango,Mango_V06,Mangifera indica,9.08,,37.1,179.0,sandy,highland,"Tropical fruit tree valued for its sweet, juicy fruit.",,0.333
+CROP_0325,Hemp,Hemp_V06,Cannabis sativa,2.27,460,30.7,95.0,clay,continental,Hemp (Cannabis sativa) grown in continental climates.,0.463,0.278
+CROP_0258,Tea,Tea_V09,Camellia sinensis,2.65,1411,29.9,385.0,silty,temperate,Evergreen shrub grown in highland tropics for its processed leaves.,0.224,0.247
+CROP_0070,Rye,Rye_V01,Secale cereale,2.92,572,32.4,109.0,silty,subtropical,Hardy cereal that grows in poor soils and cold climates.,,0.608
+CROP_0390,Tobacco,Tobacco_V01,Nicotiana tabacum,2.21,742,36.6,122.0,laterite,temperate,Tobacco (Nicotiana tabacum) grown in temperate climates.,0.538,0.905
+CROP_0067,Oat,Oat_V08,Avena sativa,2.54,418,27.1,102.0,chalky,continental,Cool-season cereal valued for human nutrition and livestock feed.,0.413,0.762
+CROP_0310,Flaxseed,Flaxseed_V01,Linum usitatissimum,1.08,389,27.2,102.0,alluvial,highland,Flaxseed (Linum usitatissimum) grown in highland climates.,0.777,0.611
+CROP_0426,Mung Bean,Mung Bean_V07,Vigna radiata,1.06,220,45.6,62.0,loamy,arid,Mung Bean (Vigna radiata) grown in arid climates.,,0.597
+CROP_0368,Safflower,Safflower_V09,Carthamus tinctorius,1.49,365,41.5,109.0,alluvial,subtropical,Safflower (Carthamus tinctorius) grown in subtropical climates.,0.819,
+CROP_0427,Mung Bean,Mung Bean_V08,Vigna radiata,1.4,570,,68.0,chalky,subtropical,Mung Bean (Vigna radiata) grown in subtropical climates.,0.685,0.272
+CROP_0243,Coffee,Coffee_V04,Coffea arabica,1.96,1029,30.1,315.0,silty,mediterranean,Tropical shrub whose seeds are roasted to produce coffee beverage.,,0.856
+CROP_0193,Spinach,Spinach_V04,Spinacia oleracea,11.52,229,32.8,,silty,arid,Cool-season leafy vegetable rich in iron and vitamins.,,0.412
+CROP_0400,Sweet Potato,Sweet Potato_V01,Ipomoea batatas,15.89,,42.9,120.0,clay,tropical,Sweet Potato (Ipomoea batatas) grown in tropical climates.,0.495,0.67
+CROP_0172,Tomato,Tomato_V03,Solanum lycopersicum,43.69,526,27.4,89.0,laterite,highland,Warm-season fruit grown globally. Rich in lycopene and vitamin C.,,0.223
+CROP_0460,Fonio,Fonio_V01,Digitaria exilis,0.99,385,46.0,73.0,alluvial,subtropical,Fonio (Digitaria exilis) grown in subtropical climates.,0.803,0.8
+CROP_0231,Mango,Mango_V02,Mangifera indica,10.8,949,,188.0,laterite,temperate,"Tropical fruit tree valued for its sweet, juicy fruit.",0.948,
+CROP_0289,Amaranth,Amaranth_V10,Amaranthus hypochondriacus,2.14,170,,81.0,clay,arid,Ancient grain crop with high protein content. Grows in warm climates.,,0.73
+CROP_0158,Sugarcane,Sugarcane_V09,Saccharum officinarum,52.93,1753,42.1,352.0,laterite,subtropical,Tall perennial grass grown in tropical climates for sugar and ethanol.,,
+CROP_0293,Buckwheat,Buckwheat_V04,Fagopyrum esculentum,2.22,425,31.4,72.0,chalky,subtropical,Fast-growing pseudo-cereal tolerant of poor soils.,,0.631
+CROP_0246,Coffee,Coffee_V07,Coffea arabica,2.11,878,26.4,404.0,sandy,highland,Tropical shrub whose seeds are roasted to produce coffee beverage.,0.848,
+CROP_0213,Yam,Yam_V04,Dioscorea rotundata,,,44.0,220.0,alluvial,tropical,Tropical tuber crop with high starch content. Important in West Africa.,0.484,0.799
+CROP_0022,Maize,Maize_V03,Zea mays,7.03,414,34.7,108.0,sandy,continental,"Versatile crop used for food, feed, and biofuel. Thrives in warm climates.",0.25,0.509
+CROP_0445,Black-eyed Pea,Black-eyed Pea_V06,Vigna unguiculata subsp.,1.35,454,41.4,74.0,laterite,subtropical,Black-eyed Pea (Vigna unguiculata subsp.) grown in subtropical climates.,,0.354
+CROP_0034,Sorghum,Sorghum_V05,Sorghum bicolor,4.08,337,41.2,106.0,laterite,continental,Drought-tolerant cereal ideal for arid and semi-arid regions.,0.515,0.405
+CROP_0178,Tomato,Tomato_V09,Solanum lycopersicum,47.38,795,31.4,102.0,loamy,subtropical,Warm-season fruit grown globally. Rich in lycopene and vitamin C.,0.64,0.723
+CROP_0280,Amaranth,Amaranth_V01,Amaranthus hypochondriacus,2.08,153,46.6,73.0,alluvial,arid,Ancient grain crop with high protein content. Grows in warm climates.,0.259,0.472
+CROP_0062,Oat,Oat_V03,Avena sativa,2.81,409,32.2,128.0,alluvial,mediterranean,Cool-season cereal valued for human nutrition and livestock feed.,0.676,
+CROP_0001,Wheat,Wheat_V02,Triticum aestivum,4.39,420,34.5,129.0,silty,continental,High-yield cereal crop widely grown in temperate climates. Staple food for billions.,0.236,0.517
+CROP_0250,Tea,Tea_V01,Camellia sinensis,3.72,1675,29.1,354.0,clay,subtropical,Evergreen shrub grown in highland tropics for its processed leaves.,0.13,0.612
+CROP_0378,Jute,Jute_V09,Corchorus olitorius,2.18,1746,41.7,126.0,clay,tropical,Jute (Corchorus olitorius) grown in tropical climates.,,0.604
+CROP_0419,Cowpea,Cowpea_V10,Vigna unguiculata,1.37,496,43.8,80.0,clay,subtropical,Cowpea (Vigna unguiculata) grown in subtropical climates.,0.764,0.775
+CROP_0093,Chickpea,Chickpea_V04,Cicer arietinum,2.14,362,38.4,,chalky,temperate,Drought-tolerant legume widely grown in South Asia and the Mediterranean.,0.254,0.72
+CROP_0110,Pea,Pea_V01,Pisum sativum,1.72,194,34.9,89.0,clay,arid,Cool-season legume grown for both fresh and dried seeds.,0.449,0.507
+CROP_0145,Cotton,Cotton_V06,Gossypium hirsutum,2.52,669,35.6,147.0,silty,highland,Fiber crop grown in tropical and subtropical climates. Also yields cottonseed oil.,0.373,0.412
+CROP_0455,Chia,Chia_V06,Salvia hispanica,0.93,308,29.9,92.0,chalky,highland,Chia (Salvia hispanica) grown in highland climates.,0.815,0.697
+CROP_0233,Mango,Mango_V04,Mangifera indica,10.77,413,44.9,200.0,chalky,arid,"Tropical fruit tree valued for its sweet, juicy fruit.",,0.865
+CROP_0457,Chia,Chia_V08,Salvia hispanica,0.85,223,39.1,87.0,alluvial,arid,Chia (Salvia hispanica) grown in arid climates.,0.129,0.85
+CROP_0479,Lupin,Lupin_V10,Lupinus angustifolius,,472,,129.0,sandy,subtropical,Lupin (Lupinus angustifolius) grown in subtropical climates.,0.672,0.525
+CROP_0024,Maize,Maize_V05,Zea mays,5.16,392,,95.0,chalky,continental,"Versatile crop used for food, feed, and biofuel. Thrives in warm climates.",,0.71
+CROP_0215,Yam,Yam_V06,Dioscorea rotundata,9.55,569,43.7,242.0,silty,semi-arid,Tropical tuber crop with high starch content. Important in West Africa.,,
+CROP_0301,Teff,Teff_V02,Eragrostis tef,,387,35.8,98.0,silty,mediterranean,Teff (Eragrostis tef) grown in mediterranean climates.,0.728,0.555
+CROP_0401,Sweet Potato,Sweet Potato_V02,Ipomoea batatas,12.45,608,30.2,115.0,sandy,highland,Sweet Potato (Ipomoea batatas) grown in highland climates.,,0.389
+CROP_0072,Rye,Rye_V03,Secale cereale,3.41,319,32.4,116.0,chalky,semi-arid,Hardy cereal that grows in poor soils and cold climates.,,0.941
+CROP_0073,Rye,Rye_V04,Secale cereale,2.27,273,30.5,122.0,chalky,semi-arid,Hardy cereal that grows in poor soils and cold climates.,,0.248
+CROP_0405,Sweet Potato,Sweet Potato_V06,Ipomoea batatas,11.9,332,42.0,137.0,silty,arid,Sweet Potato (Ipomoea batatas) grown in arid climates.,0.603,0.828
+CROP_0014,Rice,Rice_V05,Oryza sativa,,994,32.7,149.0,clay,temperate,Semi-aquatic cereal grown in flooded paddies. Primary food source in Asia.,0.282,0.501
+CROP_0248,Coffee,Coffee_V09,Coffea arabica,,663,33.5,402.0,alluvial,semi-arid,Tropical shrub whose seeds are roasted to produce coffee beverage.,0.575,0.941
+CROP_0150,Sugarcane,Sugarcane_V01,Saccharum officinarum,70.08,1589,38.7,373.0,loamy,mediterranean,Tall perennial grass grown in tropical climates for sugar and ethanol.,0.252,0.889
+CROP_0155,Sugarcane,Sugarcane_V06,Saccharum officinarum,55.92,1655,39.3,340.0,loamy,subtropical,Tall perennial grass grown in tropical climates for sugar and ethanol.,0.622,
+CROP_0191,Spinach,Spinach_V02,Spinacia oleracea,,216,,,chalky,arid,Cool-season leafy vegetable rich in iron and vitamins.,0.198,0.756
+CROP_0156,Sugarcane,Sugarcane_V07,Saccharum officinarum,59.0,1385,35.5,356.0,laterite,continental,Tall perennial grass grown in tropical climates for sugar and ethanol.,,0.385
+CROP_0190,Spinach,Spinach_V01,Spinacia oleracea,11.16,177,32.6,47.0,peaty,arid,Cool-season leafy vegetable rich in iron and vitamins.,0.465,
+CROP_0060,Oat,Oat_V01,Avena sativa,102.9,361,33.7,,peaty,semi-arid,Cool-season cereal valued for human nutrition and livestock feed.,0.639,
+CROP_0078,Rye,Rye_V09,Secale cereale,2.41,421,27.6,124.0,chalky,mediterranean,Hardy cereal that grows in poor soils and cold climates.,0.82,0.463
+CROP_0267,Cocoa,Cocoa_V08,Theobroma cacao,0.49,712,36.4,316.0,loamy,arid,Tropical tree whose seeds are used to produce chocolate.,0.775,0.619
+CROP_0020,Maize,Maize_V01,Zea mays,6.19,549,36.2,95.0,clay,temperate,"Versatile crop used for food, feed, and biofuel. Thrives in warm climates.",,0.935

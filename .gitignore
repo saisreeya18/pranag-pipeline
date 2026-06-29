@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/raw/*
+data/external/*
+!data/raw/.gitkeep
+!data/external/.gitkeep
+models/*.pkl
+index/
+reports/*.html

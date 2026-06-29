@@ -1,0 +1,35 @@
+id,name,variety,species,yield_tons_per_ha,water_requirement_mm,heat_tolerance_C,growing_days,soil_type,region,description,drought_tolerance_score,nutrient_use_efficiency,reject_reason
+CROP_0222,Banana,Banana_V03,Musa acuminata,30.94,1479,40.1,,clay,tropical,Tropical fruit crop grown year-round. High in potassium.,,,yield_tons_per_ha
+CROP_0159,Sugarcane,Sugarcane_V10,Saccharum officinarum,58.35,700,43.2,357.0,clay,arid,Tall perennial grass grown in tropical climates for sugar and ethanol.,,,yield_tons_per_ha
+CROP_0151,Sugarcane,Sugarcane_V02,Saccharum officinarum,86.08,2074,42.0,,chalky,tropical,Tall perennial grass grown in tropical climates for sugar and ethanol.,0.355,0.821,yield_tons_per_ha
+CROP_0176,Tomato,Tomato_V07,Solanum lycopersicum,49.26,912,36.7,103.0,sandy,tropical,Warm-season fruit grown globally. Rich in lycopene and vitamin C.,0.837,0.295,yield_tons_per_ha
+CROP_0220,Banana,Banana_V01,Musa acuminata,34.63,533,41.7,418.0,silty,arid,Tropical fruit crop grown year-round. High in potassium.,0.47,,yield_tons_per_ha; growing_days
+CROP_0170,Tomato,Tomato_V01,Solanum lycopersicum,48.37,308,36.7,84.0,peaty,arid,Warm-season fruit grown globally. Rich in lycopene and vitamin C.,0.303,0.288,yield_tons_per_ha
+CROP_0262,Cocoa,Cocoa_V03,Theobroma cacao,0.41,710,36.2,412.0,loamy,arid,Tropical tree whose seeds are used to produce chocolate.,0.623,,growing_days
+CROP_0487,Velvet Bean,Velvet Bean_V08,Mucuna pruriens,3.49,9999,42.1,130.0,sandy,arid,Velvet Bean (Mucuna pruriens) grown in arid climates.,0.466,,water_requirement_mm
+CROP_0154,Sugarcane,Sugarcane_V05,Saccharum officinarum,62.97,1376,36.3,364.0,clay,continental,Tall perennial grass grown in tropical climates for sugar and ethanol.,,0.605,yield_tons_per_ha
+CROP_0189,Onion,Onion_V10,Allium cepa,13.57,9999,27.0,97.0,loamy,highland,Bulb vegetable with pungent flavor. Grown in a wide range of climates.,0.702,,water_requirement_mm
+CROP_0171,Tomato,Tomato_V02,Solanum lycopersicum,41.1,,24.6,84.0,sandy,highland,Warm-season fruit grown globally. Rich in lycopene and vitamin C.,0.483,0.24,yield_tons_per_ha
+CROP_0225,Banana,Banana_V06,Musa acuminata,30.23,,38.2,365.0,loamy,subtropical,Tropical fruit crop grown year-round. High in potassium.,0.215,,yield_tons_per_ha
+CROP_0245,Coffee,Coffee_V06,Coffea arabica,2.19,894,30.7,407.0,laterite,mediterranean,Tropical shrub whose seeds are roasted to produce coffee beverage.,0.242,0.299,growing_days
+CROP_0175,Tomato,Tomato_V06,Solanum lycopersicum,42.32,586,29.3,98.0,sandy,continental,Warm-season fruit grown globally. Rich in lycopene and vitamin C.,0.585,0.599,yield_tons_per_ha
+CROP_0221,Banana,Banana_V02,Musa acuminata,30.78,1196,34.1,410.0,laterite,continental,Tropical fruit crop grown year-round. High in potassium.,0.111,0.725,yield_tons_per_ha; growing_days
+CROP_0153,Sugarcane,Sugarcane_V04,Saccharum officinarum,54.13,1178,35.7,369.0,peaty,highland,Tall perennial grass grown in tropical climates for sugar and ethanol.,0.579,0.225,yield_tons_per_ha
+CROP_0228,Banana,Banana_V09,Musa acuminata,30.2,1331,38.9,384.0,laterite,mediterranean,Tropical fruit crop grown year-round. High in potassium.,0.503,0.299,yield_tons_per_ha
+CROP_0260,Cocoa,Cocoa_V01,Theobroma cacao,0.53,1626,34.5,401.0,silty,mediterranean,Tropical tree whose seeds are used to produce chocolate.,0.875,0.728,growing_days
+CROP_0152,Sugarcane,Sugarcane_V03,Saccharum officinarum,74.79,1432,32.3,364.0,loamy,highland,Tall perennial grass grown in tropical climates for sugar and ethanol.,,0.448,yield_tons_per_ha
+CROP_0157,Sugarcane,Sugarcane_V08,Saccharum officinarum,55.7,2039,40.8,355.0,clay,subtropical,Tall perennial grass grown in tropical climates for sugar and ethanol.,,0.265,yield_tons_per_ha
+CROP_0174,Tomato,Tomato_V05,Solanum lycopersicum,47.5,361,33.1,99.0,peaty,semi-arid,Warm-season fruit grown globally. Rich in lycopene and vitamin C.,0.174,0.849,yield_tons_per_ha
+CROP_0387,Sisal,Sisal_V08,Agave sisalana,1.65,278,47.9,412.0,clay,arid,Sisal (Agave sisalana) grown in arid climates.,0.643,,growing_days
+CROP_0286,Amaranth,Amaranth_V07,Amaranthus hypochondriacus,104.1,161,47.4,74.0,peaty,arid,Ancient grain crop with high protein content. Grows in warm climates.,,,yield_tons_per_ha
+CROP_0226,Banana,Banana_V07,Musa acuminata,36.27,,31.1,400.0,loamy,highland,Tropical fruit crop grown year-round. High in potassium.,,0.677,yield_tons_per_ha
+CROP_0173,Tomato,Tomato_V04,Solanum lycopersicum,41.45,502,26.2,103.0,clay,highland,Warm-season fruit grown globally. Rich in lycopene and vitamin C.,0.561,0.768,yield_tons_per_ha
+CROP_0172,Tomato,Tomato_V03,Solanum lycopersicum,43.69,526,27.4,89.0,laterite,highland,Warm-season fruit grown globally. Rich in lycopene and vitamin C.,,0.223,yield_tons_per_ha
+CROP_0158,Sugarcane,Sugarcane_V09,Saccharum officinarum,52.93,1753,42.1,352.0,laterite,subtropical,Tall perennial grass grown in tropical climates for sugar and ethanol.,,,yield_tons_per_ha
+CROP_0246,Coffee,Coffee_V07,Coffea arabica,2.11,878,26.4,404.0,sandy,highland,Tropical shrub whose seeds are roasted to produce coffee beverage.,0.848,,growing_days
+CROP_0178,Tomato,Tomato_V09,Solanum lycopersicum,47.38,795,31.4,102.0,loamy,subtropical,Warm-season fruit grown globally. Rich in lycopene and vitamin C.,0.64,0.723,yield_tons_per_ha
+CROP_0248,Coffee,Coffee_V09,Coffea arabica,,663,33.5,402.0,alluvial,semi-arid,Tropical shrub whose seeds are roasted to produce coffee beverage.,0.575,0.941,growing_days
+CROP_0150,Sugarcane,Sugarcane_V01,Saccharum officinarum,70.08,1589,38.7,373.0,loamy,mediterranean,Tall perennial grass grown in tropical climates for sugar and ethanol.,0.252,0.889,yield_tons_per_ha
+CROP_0155,Sugarcane,Sugarcane_V06,Saccharum officinarum,55.92,1655,39.3,340.0,loamy,subtropical,Tall perennial grass grown in tropical climates for sugar and ethanol.,0.622,,yield_tons_per_ha
+CROP_0156,Sugarcane,Sugarcane_V07,Saccharum officinarum,59.0,1385,35.5,356.0,laterite,continental,Tall perennial grass grown in tropical climates for sugar and ethanol.,,0.385,yield_tons_per_ha
+CROP_0060,Oat,Oat_V01,Avena sativa,102.9,361,33.7,,peaty,semi-arid,Cool-season cereal valued for human nutrition and livestock feed.,0.639,,yield_tons_per_ha
